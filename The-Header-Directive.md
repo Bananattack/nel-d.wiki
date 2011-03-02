@@ -1,6 +1,6 @@
 The header directive defines an iNES header, which describes what sort of cartridge ROM to generate. This is done by declaring a header with the `ines` keyword. It should appear before any other statements.
 
-The statement's general form is structured like so:
+The directive's general form is structured like so:
     ines:
         setting = value,
         setting = value,
