@@ -17,7 +17,7 @@ Table of Contents
 * Statements
     - [[Branches]], using `goto` and `goto ... when` statements.
     - [[Subroutines]], using `call` and `return` statements.
-    - [[Interrupts]], using `resume` statements.
+    - [[Interrupts]], setting up NES's interrupt vectors and using `resume` statements.
     - [[Instructions]], of form `this: command, command, ...`
     - [[Data Statements]], for emitting `byte` or `word` data into the code literally.
     - [[Binary Embeds]], by using the `embed` keyword to insert a binary file verbatim where it .
