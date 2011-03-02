@@ -8,6 +8,6 @@ Table of Contents
 -----------------
 * [[Introduction]], for a bit of background.
 * [[Compiling the Compiler]], to participate in this project.
-* [[The Language]], for a detailed reference manual about the language.
+* **[[The Language]]**, for a detailed reference manual.
 * [[The License]], which is MIT.
 * [[Acknowledgements]], for more fun reading.
