@@ -2,12 +2,12 @@ Integers, as referred to in this manual, describe a specific (unsigned) subset o
 
 Decimal Integers
 ----------------
-Decimal (base-10) integers are the most straightforward, and consist simply of of the digits `0 .. 9`.
+Decimal (base-10) integers are the most straightforward, and consist simply of of the digits `0 .. 9`. *eg*. `12345`, `240`.
 
 Hexadecimal Integers
 --------------------
-Hexadecimal (base-16) integers consist of the prefix `0x`, followed by digits `0 .. 9` / `A .. F` / `a .. f`.
+Hexadecimal (base-16) integers consist of the prefix `0x`, followed by digits `0 .. 9` / `A .. F` / `a .. f`. *eg*. `0xFACE`, `0x23C0`.
 
 Binary Integers
 --------------------
-Binary (base-2) integers consist of the prefix `0b`, followed by digits `0 .. 1`.
+Binary (base-2) integers consist of the prefix `0b`, followed by digits `0 .. 1`. *eg*. `0b101010`, `0b11`.
