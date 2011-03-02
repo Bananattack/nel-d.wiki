@@ -1,1 +1,1 @@
-Packages are named [[scopes|Scoping]]. TODO.
+Packages are named [[scopes|Scoping]]. Basically, they allow grouping of a bunch of symbols into a common bundle.
