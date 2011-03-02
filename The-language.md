@@ -4,18 +4,18 @@ Nel changes syntax for the better. It introduces language keywords and new synta
 
 Table of Contents
 -----------------
-* [[ines Header]]
+* [[The `ines` Header|ines Header]]
 * [[Relocation Directives]]
 * Definitions
-    * [[Label Definitions]]
-    * [[Constant Definitions]]
-    * [[Variable Definitions]]
-    * [[Scoping Constructs]]
+    - [[Label Definitions]]
+    - [[Constant Definitions]]
+    - [[Variable Definitions]]
+    - [[Scoping Constructs]]
 * Statements
-    * [[Data Statements]]
-    * [[goto Statements]]
-    * [[call and return Statements]]
-    * [[Interrupts and the resume Statement]]
+    - [[Data Statements]]
+    - [[`goto` Statements|goto Statements]]
+    - [[`call` and `return` Statements|call and return Statements]]
+    * [[Interrupts and the `resume` Statement|Interrupts and the resume Statement]]
     * [[Instructions]]
 * Expressions
     * [[Constant Expressions]]
