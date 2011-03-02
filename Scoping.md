@@ -1,8 +1,10 @@
-Sometimes it is useful to define a private scope for symbol definitions. Often you want to reuse the name of a previously symbol, and it can be convenient to not have to prefix names to prevent name duplicates. Perhaps you are making a few labels you only really care to use in a subroutine. At any rate, there is a scoping block for just that, using `begin` and `end` to delimit it.
+Sometimes it is useful to define a private scope for symbol definitions. Often you want to reuse the name of a previously symbol, and it can be convenient to not have to prefix names to prevent name duplicates. Perhaps you are making a few labels which you only really care to use in a subroutine. At any rate, there is a scoping block for just that, using `begin` and `end` to delimit it.
 
-`begin` / `end` create an anonymous namespace for the symbols, allowing access to symbols only from inside its block. This effectively makes symbols "local" to the block -- although, things like the ram counter and rom counter are still advanced within this block. This does *not* imply any sort of stack in the actual runtime code, and simply creates a private symbol block.
+`begin` / `end` creates a new scope for the symbols, allowing access to those newly-defined symbols only from inside its block.
 
-Scoping blocks get access to all locals outside their block, but new definitions inside the block stay private to that block, and definitions will shadow old symbols from outside.
+A scope effectively makes symbols "local" to the block -- although, things like the ram counter and rom counter are still advanced within this block. This does *not* imply any sort of stack in the actual runtime code, and simply creates a private symbol block.
+
+Scopes get access to all locals in their parent scope, but new definitions inside the block stay private to that block, and definitions will shadow old symbols from its parent scope.
 
 Example
 -------
@@ -10,7 +12,7 @@ Here are some cheesy examples of scoping blocks:
     let x = 10
     let y = 13
     begin
-        let x = y // Reusing the name x, and within this scope will be equal to y.
+        let x = y // Reusing the name x, and accessing the symbol y which is in a parent scope.
     end
 
     // Using begin/end for keeping subroutine-local labels.
