@@ -2,4 +2,22 @@ The reference manual for Nel, a language which is intended to run on the origina
 
 Nel changes syntax for the better. It introduces language keywords and new syntactic constructs, instead of relying on dot-prefixed `.directives`. It no longer mandates obscure whitespace rules. It combines similar 6502 instructions into condensed groups (`this: get src`, instead of `lda`, `ldx`, `ldy`, `tax`, `txs`, and so forth). The result is more legible assembly.
 
-TODO
+Table of Contents
+-----------------
+* [[ines Header]]
+* [[Relocation Directives]]
+* Definitions
+  * [[Label Definitions]]
+  * [[Constant Definitions]]
+  * [[Variable Definitions]]
+  * [[Scoping Constructs]]
+* Statements
+  * [[Data Statements]]
+  * [[goto Statements]]
+  * [[call and return Statements]]
+  * [[Interrupts and the resume Statement]]
+  * [[Instructions]]
+* Expressions
+  * [[Constant Expressions]]
+  * [[Registers & Memory Addressing Modes]]
+  * [[Processor Status Flags]]
