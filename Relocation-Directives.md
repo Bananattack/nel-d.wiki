@@ -2,7 +2,7 @@ Relocation directives affect what memory area of ROM to write to or where to res
 
 Bank Selection
 --------------
-Bank selection can be accomplished by `rom bank b, loc:`, where <em>b</em> is the 8KB bank to choose, and `loc` is the location to start the program counter within that bank. What values of *b* are valid depends on how many `prg` and `chr` banks there are in the cart (see [[The Header Directive]]), with the valid range being 0 <= `b` < (`prg` * 2 + `chr`) banks. `loc` is an unsigned 16-bit expression in the range `0 .. 65535`.
+Bank selection can be accomplished by `rom bank b, loc:`, where `b` is the 8KB bank to choose, and `loc` is the location to start the program counter within that bank. What values of `b` are valid depends on how many `prg` and `chr` banks there are in the cart (see [[The Header Directive]]), with the valid range being 0 <= `b` < (`prg` * 2 + `chr`) banks. `loc` is an unsigned 16-bit expression in the range `0 .. 65535`.
 
 ROM Relocation
 --------------
