@@ -12,11 +12,12 @@ Table of Contents
     - [[Label Definitions]], using the `def` keyword to point to a particular section.
     - [[Constant Definitions]], using the `let` keyword.
     - [[Variable Definitions]], using the `var` keyword.
-    - [[Scoping and Namespacing Constructs]], using `begin` / `end` blocks and `package` definitions.
+    - [[Scoping]], using a `begin` / `end` block.
+    - [[Package Definitions]], using a `package` block.
 * Statements
-    - [[Branches]], using the `goto` and `goto ... when` statements.
+    - [[Branches]], using `goto` and `goto ... when` statements.
     - [[Subroutines]], using `call` and `return` statements.
-    - [[Interrupts]], using the `resume` statements.
+    - [[Interrupts]], using `resume` statements.
     - [[Instructions]], of form `this: command, command, ...`
     - [[Data Statements]], for emitting `byte` or `word` data into the code literally.
     - [[Binary Embeds]], by using the `embed` keyword to insert a binary file verbatim where it .
