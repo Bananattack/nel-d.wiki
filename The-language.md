@@ -4,20 +4,24 @@ Nel changes syntax for the better. It introduces language keywords and new synta
 
 Table of Contents
 -----------------
-* [[The `ines` Header|ines Header]]
-* [[Relocation Directives]]
+* Directives
+    - [[The Header Directive]], using the `ines` keyword to setup the output file.
+    - [[Relocation Directives]], using `rom`, `rom bank` and `ram` to move addresses within the code.
+    - [[Inclusion Directives]], using the `include` keyword to require an external source file.
 * Definitions
-    - [[Label Definitions]]
-    - [[Constant Definitions]]
-    - [[Variable Definitions]]
-    - [[Scoping Constructs]]
+    - [[Label Definitions]], using the `def` keyword to point to a particular section.
+    - [[Constant Definitions]], using the `let` keyword.
+    - [[Variable Definitions]], using the `var` keyword.
+    - [[Scoping and Namespacing Constructs]], using `begin` / `end` blocks and `package` definitions.
 * Statements
-    - [[Data Statements]]
-    - [[`goto` Statements|goto Statements]]
-    - [[`call` and `return` Statements|call and return Statements]]
-    * [[Interrupts and the `resume` Statement|Interrupts and the resume Statement]]
-    * [[Instructions]]
-* Expressions
-    * [[Constant Expressions]]
-    * [[Registers & Memory Addressing Modes]]
-    * [[Processor Status Flags]]
+    - [[Branches]], using the `goto` and `goto ... when` statements.
+    - [[Subroutines]], using `call` and `return` statements.
+    - [[Interrupts]], using the `resume` statements.
+    - [[Instructions]], of form `this: command, command, ...`
+    - [[Data Statements]], for emitting `byte` or `word` data into the code literally.
+    - [[Binary Embeds]], by using the `embed` keyword to insert a binary file verbatim where it .
+* Expressions and Arguments
+    - [[Integer Literals]] for decimal, hexadecimal or binary integers.
+    - [[Constant Expressions]] for combining terms and literals.
+    - [[Registers & Memory Addressing Modes]] which affect how an expression should be interpreted in regards to an instruction.
+    - [[Processor Status Flags]] for use in various conditional branches and instructions.
