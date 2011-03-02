@@ -2,15 +2,15 @@ Relocation directives affect what memory area of ROM to write to or where to res
 
 Bank Selection
 --------------
-Bank selection can be accomplished by `rom bank b, loc:`, where <em>b</em> is the 8KB bank to choose, and `loc` is the location to start the program counter within that bank. What values of *b* are valid depends on how many `prg` and `chr` banks there are in the cart (see [[The Header Directive]]), with the valid range being 0 <= `b` < (`prg` * 2 + `chr`) banks. `loc` is an unsigned 16-bit expression in the range 0 .. 65535.
+Bank selection can be accomplished by `rom bank b, loc:`, where <em>b</em> is the 8KB bank to choose, and `loc` is the location to start the program counter within that bank. What values of *b* are valid depends on how many `prg` and `chr` banks there are in the cart (see [[The Header Directive]]), with the valid range being 0 <= `b` < (`prg` * 2 + `chr`) banks. `loc` is an unsigned 16-bit expression in the range `0 .. 65535`.
 
 ROM Relocation
 --------------
-Once a bank has been selected, the position in ROM may be relocated as desired, with a `rom loc:` directive. Advancing positions like this will automatically pad the gap between the old program counter and `loc` with filler data. `loc` is an unsigned 16-bit expression in the range 0 .. 65535, which must be greater than the current value of the internal program counter (You cannot move backwards in a bank).
+Once a bank has been selected, the position in ROM may be relocated as desired, with a `rom loc:` directive. Advancing positions like this will automatically pad the gap between the old program counter and `loc` with filler data. `loc` is an unsigned 16-bit expression in the range `0 .. 65535`, which must be greater than the current value of the internal program counter (You cannot move backwards in a bank).
 
 RAM Relocation
 --------------
-The RAM position can also be modified. This is done by a `ram loc:` statement. This changes the location from which the internal RAM counter, which is used to allocate static space for variables. `loc` is an unsigned 16-bit expression in the range 0 .. 65535.
+The RAM position can also be modified. This is done by a `ram loc:` statement. This changes the location from which the internal RAM counter, which is used to allocate static space for variables. `loc` is an unsigned 16-bit expression in the range `0 .. 65535`.
 
 Example
 -------
