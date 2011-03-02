@@ -1,0 +1,1 @@
+Packages are named [[scopes|Scoping]]. TODO.
