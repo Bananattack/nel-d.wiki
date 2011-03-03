@@ -1,8 +1,6 @@
 Data statements are used to write values into the ROM. They have the form `storage: item, item, ... item`, where **storage** is either `byte` (1 byte) or `word` (2 byte), and each **item** is a value to write. The items are padded with zeroes to the storage unit's size.
 
-Items can be [[constant expressions|Constant Expressions]], with each value fitting into one storage unit.
-
-Items can also be [[strings|String Literals]]. Strings are treated as a sequence of ASCII characters, and they are *not* null-terminated. You should decide on whether you want length or a `\0` terminator of your own free will. Each characters is padded as necessary, depending on whether `byte` or `word` is used for a storage unit.
+Items can be [[constant expressions|Constant Expressions]], with each value fitting into one storage unit. Items can also be [[strings|String Literals]]. Strings are treated as a sequence of ASCII characters, and they are *not* null-terminated. You should decide on whether you want length or a `\0` terminator of your own free will. Each characters is padded as necessary, depending on whether `byte` or `word` is used for a storage unit.
 
 Example
 -------
