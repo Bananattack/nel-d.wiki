@@ -28,11 +28,12 @@ with something like this:
     def foo:
 
 These are possible **conditions** for use with `goto location when condition`:
-* `goto location when carry` (Opcode `0xB0`, 6502 mnemonic `bcs`)
-* `goto location when not carry` (Opcode `0x90`, 6502 mnemonic `bcc`)
-* `goto location when zero` (Opcode `0xF0`, 6502 mnemonic `beq`)
-* `goto location when not zero` (Opcode `0xD0`, 6502 mnemonic `bne`)
-* `goto location when overflow` (Opcode `0x70`, 6502 mnemonic `bvs`)
-* `goto location when not overflow` (Opcode `0x50`, 6502 mnemonic `bvc`)
-* `goto location when negative` (Opcode `0x30`, 6502 mnemonic `bmi`)
-* `goto location when not negative` (Opcode `0x10`, 6502 mnemonic `bpl`)
+
+* `goto location when carry` (Opcode `0xB0`, 6502 mnemonic `bcs`) - To branch when carry flag is set.
+* `goto location when not carry` (Opcode `0x90`, 6502 mnemonic `bcc`) - To branch when carry flag is unset.
+* `goto location when zero` (Opcode `0xF0`, 6502 mnemonic `beq`) - To branch when zero flag is set.
+* `goto location when not zero` (Opcode `0xD0`, 6502 mnemonic `bne`)  - To branch when zero flag is unset.
+* `goto location when overflow` (Opcode `0x70`, 6502 mnemonic `bvs`) - To branch when overflow flag is set.
+* `goto location when not overflow` (Opcode `0x50`, 6502 mnemonic `bvc`) - To branch when overflow is unset.
+* `goto location when negative` (Opcode `0x30`, 6502 mnemonic `bmi`) - To branch when negative flag is set.
+* `goto location when not negative` (Opcode `0x10`, 6502 mnemonic `bpl`) - To branch when negative flag is unset.
