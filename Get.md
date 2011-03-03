@@ -1,0 +1,20 @@
+The command *this*: get *src*, copies the contents of source argument <em>src</em> into <em>this</em>. The <code>zero</code> and <code>negative</code> p-flags are modified accordingly.
+
+*this*: get a
+-------------
+* Copies the value of the register `a` into *this*, where *this* is the register `x` (opcode `0xAA`, 6502 mnemonic `tax`), the register `y` (opcode `0xA8`, 6502 mnemonic `tay`), or some memory term `M` (alias for `a: put M` -- see [[put]] for details).
+
+*this*: get x
+-------------
+* Copies the value of the register `x` into *this*, where *this* is the register `a` (opcode `0x8A`, 6502 mnemonic `txa`), the register `s` (opcode `0x9A`, 6502 mnemonic `txs`), or some memory term `M` (alias for `x: put M` -- see [[put]] for details).
+
+*this*: get y
+-------------
+* Copies the value of the register `y` into *this*, where *this* is the register `a` (opcode `0x98`, 6502 mnemonic `tya`), or some memory term `y` (alias for `x: put M` -- see [[put]] for details).
+
+*this*: get s
+-------------
+* Copies the value of the register `s` into *this*, where *this* is always the register `x` (opcode `0xBA`, 6502 mnemonic `tsx`).
+
+TODO: more
+
