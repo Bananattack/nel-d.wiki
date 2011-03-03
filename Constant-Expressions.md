@@ -15,6 +15,7 @@ Constant expressions can consist of terms, and (optionally) operations between t
 Operations at the moment are only binary operations. This means that unary negation (logical or arithmetic), does not exist. But you can do everything without this, with a bit of xor `^` magic instead.
 
 The precedence for these is the same as C, for better or worse (highest precedence to lowest):
+
 * `*`  `/`  `%`
 * `+`  `-`
 * `<<` `>>`
