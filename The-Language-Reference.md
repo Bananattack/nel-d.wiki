@@ -19,7 +19,7 @@ Table of Contents
     - [[Subroutines]], using `call` and `return` statements.
     - [[Interrupts]], setting up NES's interrupt vectors and using `resume` statements.
     - [[Instructions]], of form `this: command, command, ...`
-    - [[Data Statements]], for emitting `byte` or `word` data into the code literally.
+    - [[Data Statements]], for emitting `byte` or `word` data into the code.
     - [[Binary Embeds]], by using the `embed` keyword to insert a binary file verbatim.
 * Miscellaneous
     - [[Integer Literals]] for decimal, hexadecimal or binary integers.
