@@ -26,8 +26,8 @@ These are possible **conditions** for use with `goto location when condition`:
 * `not overflow` (Opcode `0x50`, 6502 mnemonic `bvc`) - To branch when overflow is unset.
 * `negative` (Opcode `0x30`, 6502 mnemonic `bmi`) - To branch when negative flag is set.
 * `not negative` (Opcode `0x10`, 6502 mnemonic `bpl`) - To branch when negative flag is unset.
-
-If you need to jump further than the machine-supported `-128 .. 127` bytes, then you should replace code that looks like this:
+<br> 
+If you need to jump further than the default `-128 .. 127` bytes, then you should replace code that looks like this:
     goto foo when condition
     // ...
     def foo:
