@@ -16,6 +16,17 @@ To *conditionally* jump to a new position in the code, depending on a conditiona
 
 The `condition` can be prefixed by `not` to negate the flag, and branch when this condition is unset, rather than set. For example, `goto loop when not zero`.
 
+These are possible **conditions** for use with `goto location when condition`:
+
+* `carry` (Opcode `0xB0`, 6502 mnemonic `bcs`) - To branch when carry flag is set.
+* `not carry` (Opcode `0x90`, 6502 mnemonic `bcc`) - To branch when carry flag is unset.
+* `zero` (Opcode `0xF0`, 6502 mnemonic `beq`) - To branch when zero flag is set.
+* `not zero` (Opcode `0xD0`, 6502 mnemonic `bne`)  - To branch when zero flag is unset.
+* `overflow` (Opcode `0x70`, 6502 mnemonic `bvs`) - To branch when overflow flag is set.
+* `not overflow` (Opcode `0x50`, 6502 mnemonic `bvc`) - To branch when overflow is unset.
+* `negative` (Opcode `0x30`, 6502 mnemonic `bmi`) - To branch when negative flag is set.
+* `not negative` (Opcode `0x10`, 6502 mnemonic `bpl`) - To branch when negative flag is unset.
+
 If you need to jump further than the machine-supported `-128 .. 127` bytes, then you should replace code that looks like this:
     goto foo when condition
     // ...
@@ -26,14 +37,3 @@ with something like this:
     def skip:
     //...
     def foo:
-
-These are possible **conditions** for use with `goto location when condition`:
-
-* `goto location when carry` (Opcode `0xB0`, 6502 mnemonic `bcs`) - To branch when carry flag is set.
-* `goto location when not carry` (Opcode `0x90`, 6502 mnemonic `bcc`) - To branch when carry flag is unset.
-* `goto location when zero` (Opcode `0xF0`, 6502 mnemonic `beq`) - To branch when zero flag is set.
-* `goto location when not zero` (Opcode `0xD0`, 6502 mnemonic `bne`)  - To branch when zero flag is unset.
-* `goto location when overflow` (Opcode `0x70`, 6502 mnemonic `bvs`) - To branch when overflow flag is set.
-* `goto location when not overflow` (Opcode `0x50`, 6502 mnemonic `bvc`) - To branch when overflow is unset.
-* `goto location when negative` (Opcode `0x30`, 6502 mnemonic `bmi`) - To branch when negative flag is set.
-* `goto location when not negative` (Opcode `0x10`, 6502 mnemonic `bpl`) - To branch when negative flag is unset.
