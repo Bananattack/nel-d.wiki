@@ -9,6 +9,6 @@ Below is the list of the command availability for each receiver.
 * `y` - **Index Register Y** - [[get]], [[put]], [[cmp]], [[inc]], [[dec]].
 * `s` - **Stack Pointer** - [[get]], [[put]].
 * `p` - **Processor Status** - [[set]], [[unset]], [[push]], [[pull]].
-* <code>M*</code> - **Memory Term** [[get]], [[put]], [[inc]], [[dec]], [[shl]], [[shr]], [[rol]], [[ror]].
+* <code>M*</code> - **Memory Term** - [[get]], [[put]], [[inc]], [[dec]], [[shl]], [[shr]], [[rol]], [[ror]].
 
 \*M is just a generalization for expressing the several kinds of memory addressing operands available on the 6502, without explicitly stating each one. You will see this used a few times.
