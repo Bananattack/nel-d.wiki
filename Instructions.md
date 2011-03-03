@@ -1,6 +1,6 @@
 Instructions take the form <code><em>receiver</em>: <em>command</em>, <em>command</em>, <em>command</em>, ...</code>. The receiver in the instruction statement acts on those commands in sequence, first-to-last.
 
-Some commands expect an argument, which are to appear directly after the command name. The commands that are available depend on the receiver selected. The kinds of argument which each command can take also changes with the receiver.
+Some commands expect an argument, which are to appear directly after the command name, and others take no argument. The commands that are available depend on the receiver selected. The kinds of argument which each command can take also changes with the receiver.
 
 Below is the list of the command availability for each receiver.
 
