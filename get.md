@@ -17,4 +17,4 @@ The command <code>*this*: get *src*</code>, copies the contents of source argume
 <tr><td><code><em>this</em>: get @[zp][y]</code></td><td><code>a</code> (0xB1, <code class='mnemonic'>lda</code>)</td></tr>
 </table>
 
-\* The code <code><em>M</em>: get <em>register</em></code> is just an alias for <code><em>register</em>: put <em>M</em></code>, and as a result no p-flags are affected by getting a <code><em>register</em></code> into <code><em>memory_flags</em></code>. The documentation for [[put]] should be consulted for further info.
+\* The code <code><em>M</em>: get <em>register</em></code> is just an alias for <code><em>register</em>: put <em>M</em></code>, and as a result no p-flags are affected by getting a <code><em>register</em></code> into <code><em>M</em></code>. The documentation for [[put]] should be consulted for further info.
