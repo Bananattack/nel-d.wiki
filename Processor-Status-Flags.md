@@ -6,3 +6,7 @@ The processor status flags are bits in the register <code>p</code>, some of whic
 * `negative` - A value calculated is negative (in two's complement). (Operations: `branch`).
 * `decimal` - Used for binary coded decimals. The NES doesn't have BCD support, so you should always turn this off. (Operations: `set`, `unset`).
 * `interrupt` - When this is set, it will disable IRQ interrupts. (Operations: `set`, `unset`).
+
+Note
+----
+Other operations than those described above may also affect these flags, so you should read over the documentation carefully.
