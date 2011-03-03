@@ -16,5 +16,5 @@ The command <code>*this*: put *src*</code>, copies the contents of the <em>this<
 <tr><td><code><em>this</em>: put @[zp][y]</code></td><td><code>a</code> (0x91, <code>sta</code>)</td></tr>
 </table>
 <br>
-* The code <code><em>M</em>: put <em>register</em></code> is just an alias for <code><em>register</em>: get <em>M</em></code>, and as a result, the <code>zero</code> and <code>negative</code> p-flags will be modified. The documentation for [[get]] should be consulted for further info.
+\* The code <code><em>M</em>: put <em>register</em></code> is just an alias for <code><em>register</em>: get <em>M</em></code>, and as a result, the <code>zero</code> and <code>negative</code> p-flags will be modified. The documentation for [[get]] should be consulted for further info.
     
