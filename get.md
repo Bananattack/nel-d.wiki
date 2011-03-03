@@ -1,21 +1,20 @@
 The command <code>*this*: get *src*</code>, copies the contents of source argument <em>src</em> into <em>this</em>. The <code>zero</code> and <code>negative</code> p-flags are modified accordingly.
-<br>
-* ***this*: get a** - Copies the value of the register `a` into *this*, where *this* is the register `x` (opcode `0xAA`, 6502 mnemonic `tax`), the register `y` (opcode `0xA8`, 6502 mnemonic `tay`), or some memory term `M` (alias for `a: put M` -- see [[put]] for details).
-<br>
-* ***this*: get x** - Copies the value of the register `x` into *this*, where *this* is the register `a` (opcode `0x8A`, 6502 mnemonic `txa`), the register `s` (opcode `0x9A`, 6502 mnemonic `txs`), or some memory term `M` (alias for `x: put M` -- see [[put]] for details).
-<br>
-* ***this*: get y** - Copies the value of the register `y` into *this*, where *this* is the register `a` (opcode `0x98`, 6502 mnemonic `tya`), or some memory term `M` (alias for `y: put M` -- see [[put]] for details).
-<br>
-* **x: get s** - Copies the value of the register `s` into the register `x` (opcode `0xBA`, 6502 mnemonic `tsx`).
-<br>
-* ***this*: get #*immediate*** - Copies the *immediate* value, into *this*, where *this* is the register `a` (opcode `0xA9`, 6502 mnemonic `lda`), the register `x` (opcode `0xA2`, 6502 mnemonic `ldx`), or the register `y` (opcode `0xA0`, 6502 mnemonic `ldy`)
-<br>
-* ***this*: get @*addr*** - Copies a value existing at the memory address *addr*, into *this*, where *this* is the register `a` (zero-page opcode `0xA5`, absolute opcode `0xAD`, 6502 mnemonic `lda`), the register `x` (zero-page opcode `0xA6`, absolute opcode `0xAE`, 6502 mnemonic `ldx`), or the register `y` (zero-page opcode `0xA4`, absolute opcode `0xAC`, 6502 mnemonic `ldy`).
-<br>
-* ***this*: get @*addr*[x]** - Copies a value existing at the memory address *addr*, indexed by `x`, into *this*, where *this* is the register `a` (zero-page opcode `0xB5`, absolute opcode `0xBD`, 6502 mnemonic `lda`), or the register `y` (zero-page opcode `0xB4`, absolute opcode `0xBC`, 6502 mnemonic `ldy`).
-<br>
-* ***this*: get @*addr*[y]** - Copies a value existing at the memory address *addr*, indexed by `y`, into *this*, where *this* is the register `x` (zero-page opcode `0xB9`, 6502 mnemonic `lda`), or the register `x` (zero-page opcode `0xB6`, absolute opcode `0xBE`, 6502 mnemonic `ldx`).
-<br>
-* **a: get @[*addr*[x]]** - Copies a value existing at the memory address *addr* indexed by `x` and then indirected, into the register `a` (opcode `0xB1`, 6502 mnemonic `lda`).
-<br>
-* **a: get @[*addr*][y]** - Copies a value existing at the memory address *addr* indirected and then indexed by `y`, into the register `a` (opcode `0xB1`, 6502 mnemonic `lda`).
+
+<table>
+<tr><th>Usage</th><th>Compatible Receiver (and Opcode, 6502 mnemonic)</th></tr>
+<tr><td><code><em>this</em>: get a</code></td><td><code>x</code> (0xAA, <code class='mnemonic'>tax</code>), <code>y</code> (0xA8, <code class='mnemonic'>tay</code>), <code><em>M</em></code>*</td></tr>
+<tr><td><code><em>this</em>: get x</code></td><td><code>a</code> (0x8A, <code class='mnemonic'>txa</code>), <code>s</code> (0x9A, <code class='mnemonic'>txs</code>), <code><em>M</em></code>*</td></tr>
+<tr><td><code><em>this</em>: get y</code></td><td><code>a</code> (0x98, <code class='mnemonic'>tya</code>), <code><em>M</em></code>*</td></tr>
+<tr><td><code><em>this</em>: get s</code></td><td><code>x</code> (0xBA, <code class='mnemonic'>tsx</code>)</td></tr>
+<tr><td><code><em>this</em>: get #immediate</code></td><td><code>a</code> (0xA9, <code class='mnemonic'>lda</code>), <code>x</code> (0xA2, <code class='mnemonic'>ldx</code>), <code>y</code> (0xA0, <code class='mnemonic'>ldy</code>)</td></tr>
+<tr><td><code><em>this</em>: get @direct</code></td><td><code>a</code> (0xAD, <code class='mnemonic'>lda</code>), <code>x</code> (0xAE, <code class='mnemonic'>ldx</code>), <code>y</code> (0xAC, <code class='mnemonic'>ldy</code>)</td></tr>
+<tr><td><code><em>this</em>: get @direct[x]</code></td><td><code>a</code> (0xBD, <code class='mnemonic'>lda</code>), <code>y</code> (0xBC, <code class='mnemonic'>ldy</code>)</td></tr>
+<tr><td><code><em>this</em>: get @direct[y]</code></td><td><code>a</code> (0xB9, <code class='mnemonic'>lda</code>), <code>x</code> (0xBE, <code class='mnemonic'>ldx</code>)</td></tr>
+<tr><td><code><em>this</em>: get @zp</code></td><td><code>a</code> (0xA5, <code class='mnemonic'>lda</code>), <code>x</code> (0xA6, <code class='mnemonic'>ldx</code>), <code>y</code> (0xA4, <code class='mnemonic'>ldy</code>)</td></tr>
+<tr><td><code><em>this</em>: get @zp[x]</code></td><td><code>a</code> (0xB5,<code class='mnemonic'>lda</code>), <code>y</code> (0xB4, <code class='mnemonic'>ldy</code>)</td></tr>
+<tr><td><code><em>this</em>: get @zp[y]</code></td><td><code>x</code> (0xB6, <code class='mnemonic'>ldx</code>)</td></tr>
+<tr><td><code><em>this</em>: get @[zp[x]]</code></td><td><code>a</code> (0xA1, <code class='mnemonic'>lda</code>)</td></tr>
+<tr><td><code><em>this</em>: get @[zp][y]</code></td><td><code>a</code> (0xB1, <code class='mnemonic'>lda</code>)</td></tr>
+</table>
+
+\* The code <code><em>M</em>: get <em>register</em></code> is just an alias for <code><em>register</em>: put <em>M</em></code>, and as a result no p-flags are affected by getting a <code><em>register</em></code> into <code><em>memory_flags</em></code>. The documentation for [[put]] should be consulted for further info.
