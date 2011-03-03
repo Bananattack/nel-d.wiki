@@ -1,4 +1,6 @@
-Instructions take the form <code><em>receiver</em>: <em>command</em>, <em>command</em>, <em>command</em>, ...</code>. The receiver in the instruction statement acts on those commands in sequence, first-to-last. This is the basis of most executable statements in nel.
+Instructions take the form <code><em>receiver</em>: <em>command</em>, <em>command</em>, <em>command</em>, ...</code>.
+
+The receiver in the instruction statement acts on those commands in sequence, first-to-last. This is the basis of most executable statements in nel.
 
 Some commands expect an argument, which are to appear directly after the command name. The commands that are available depend on the receiver selected. The kinds of argument which each command can take also changes with the receiver.
 
