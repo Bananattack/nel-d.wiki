@@ -2,6 +2,10 @@ Constant expressions are a combination of constant numeric terms. Depending on t
 
 Constant expressions can consist of terms, and (optionally) operations between those terms. Terms can be [[integers|Integer Literals]], the offsets of [[variables|Variable Definitions]] and [[labels|Label Definitions]], and the values of [[constants|]].
 
+Operators
+---------
+The following operators are supported for constant expressions.
+
 * `+`: addition
 * `-`: subtraction
 * `*`: multiplication
@@ -14,6 +18,8 @@ Constant expressions can consist of terms, and (optionally) operations between t
 * `>>`: logical bitwise shift right
 Operations at the moment are only binary operations. This means that unary negation (logical or arithmetic), does not exist. But you can do everything without this, with a bit of xor `^` magic instead.
 
+Precedence
+----------
 The precedence for these is the same as C, for better or worse (highest precedence to lowest):
 
 * `*`  `/`  `%`
@@ -23,4 +29,6 @@ The precedence for these is the same as C, for better or worse (highest preceden
 * `^`
 * `|`
 
+Grouping
+--------
 Use brackets `(` and `)` to group arithmetic terms together, which will affect evaluation order.
