@@ -10,7 +10,7 @@ The command <code>*this*: get *src*</code>, copies the contents of source argume
 
 *this*: get y
 -------------
-* Copies the value of the register `y` into *this*, where *this* is the register `a` (opcode `0x98`, 6502 mnemonic `tya`), or some memory term `y` (alias for `x: put M` -- see [[put]] for details).
+* Copies the value of the register `y` into *this*, where *this* is the register `a` (opcode `0x98`, 6502 mnemonic `tya`), or some memory term `M` (alias for `y: put M` -- see [[put]] for details).
 
 x: get s
 -------------
