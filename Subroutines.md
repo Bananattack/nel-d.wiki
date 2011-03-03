@@ -2,10 +2,7 @@ The `call location` statement is quite similar to `goto location` (see [[Branche
 
 This is useful for the purpose of having structured subroutines and reducing code repetition. A piece of code can set a few "parameter" variables, then `call subroutine`, and the *subroutine* will work, and <code>return</code> when it's done.</p>
 
-The `call label` statement has opcode `0x20` and 6502 mnemonic `jsr`, and the `return` statement has opcode `0x60` and 6502 mnemonic `rts`.
-    The stack value pushed by the `call` is specifically equal to the (program counter - 1), which might seem strange to some,
-    but thankfully `return` expects it in this format, and will correctly point to the instruction after the `call` when
-    a `return` is complete.</p>
+The `call label` statement has opcode `0x20` and 6502 mnemonic `jsr`, and the `return` statement has opcode `0x60` and 6502 mnemonic `rts`. The stack value pushed by the `call` is specifically equal to the (program counter - 1), which might seem strange to some, but thankfully `return` expects it in this format, and will correctly point to the instruction after the `call` when a `return` is complete.</p>
 
 Example
 -------
