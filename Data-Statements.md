@@ -2,7 +2,7 @@ Data statements are used to write values into the ROM. They have the form `stora
 
 Items can be [[constant expressions|Constant Expressions]], with each value fitting into one storage unit. A `byte` can allow the unsigned integer values `0..255`, and a `word` can permit the values `0..65535`
 
-Items can also be [[string literals|String Literals]]. Strings are treated as a sequence of ASCII characters, and they are *not* null-terminated. You should decide on whether you want length or a `\0` terminator of your own free will. Each characters is padded as necessary, depending on whether `byte` or `word` is used for a storage unit.
+Items can also be [[string literals|String Literals]]. Strings are treated as a sequence of ASCII characters, and they are *not* null-terminated. You should decide on whether you want length or a `\0` terminator of your own free will. Each character in the string is padded as necessary, depending on whether `byte` or `word` is used for a storage unit.
 
 Example
 -------
