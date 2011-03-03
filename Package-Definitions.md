@@ -5,4 +5,37 @@ All definitions inside the package scope are binded to members of that package. 
 
 Packages extend previous package definitions of the same name in the same scope, so a package can be split across multiple files, if desired, and symbols are shared.
 
-TODO EXAMPLES
+Example
+-------
+Declaring a package:
+    package ppu
+        package oam
+            let address = 0x2003
+            let data = 0x2004
+            let dma = 0x4014
+        end
+
+        let ctrl = 0x2000
+        let mask = 0x2001
+        let status = 0x2002
+        // oam stuff in separate package.
+        let scroll = 0x2005
+        let address = 0x2006
+        let data = 0x2007
+    end
+
+An example of a code snippet, using the above package:
+    def reset: begin
+        p: unset decimal, set interrupt
+        x: get #0xff, put s, inc, put @ppu.ctrl, put @ppu.mask
+        begin def wait_for_vbl:
+            a: bit @ppu.status
+            goto wait_for_vbl when not negative
+        end
+        begin def wait_for_vbl:
+            a: bit @ppu.status
+            goto wait_for_vbl when not negative
+        end
+        def loop:
+            goto loop
+    end
