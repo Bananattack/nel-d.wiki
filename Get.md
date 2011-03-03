@@ -22,5 +22,5 @@ The command <code>*this*: get *src*</code>, copies the contents of source argume
 
 *this*: get @*direct*
 -------------------
-* Copies a value existing at the *direct* memory address, into *this*, where *this* is the register `a` (opcode `0xAD` (or `0xA5` if zero-page), 6502 mnemonic `lda`), the register `x` (opcode `0xAE` (or `0xA6` if zero-page), 6502 mnemonic `ldx`), or the register `y` (opcode `0xAC` (or `0xA4` if zero-page), 6502 mnemonic `ldy`).
+* Copies a value existing at the *direct* memory address, into *this*, where *this* is the register `a` (zero-page opcode `0xA5`, absolute opcode `0xAD`, 6502 mnemonic `lda`), the register `x` (zero-page opcode `0xA6`, absolute opcode `0xAE`, 6502 mnemonic `ldx`), or the register `y` (zero-page opcode `0xA4`, absolute opcode `0xAC`, 6502 mnemonic `ldy`).
 
