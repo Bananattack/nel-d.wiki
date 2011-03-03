@@ -8,7 +8,7 @@ Indirect Jump
 -------------
 To *indirectly* jump to a new position in the code using a pointer to the location in memory, use the syntax `goto [location]`, where **location** is an unsigned 16-bit integer value between 0..65535. (Opcode `0x6C`, 6502 mnemonic `jmp`)
 
-Addresses are stored in little-endian order. Note that the 6502 has a quirk if the **location**'s has the form `0x--FF`, which grabs `0x--FF` and `0x--00` instead of `0x--FF` and `(0x--FF + 1)` (The low byte wraps around).
+Addresses are stored in little-endian order. Note that the 6502 has a quirk if the **location** has the form `0x--FF` (`-` means a "don't care" digit), where it grabs `0x--FF` and `0x--00` instead of `0x--FF` and `(0x--FF + 1)` (The low byte wraps around).
 
 Conditional Branching
 ---------------------
