@@ -1,3 +1,5 @@
+[[The Language Reference]] - [[Relocation Directives]]
+
 Relocation directives affect what memory area of ROM to write to or where to reserve RAM, and as a side-effect, will affect what locations that labels will end up pointing to. These become fairly important, because they set the locations in ROM for code and data statements, and addresses to maintain for variable definitions.
 
 Bank Selection
