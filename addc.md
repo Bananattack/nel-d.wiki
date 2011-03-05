@@ -1,3 +1,5 @@
+[[The Language Reference]] - [[Instructions]] - [[addc]]
+
 The command <code>a: addc *src*</code> adds the contents of source argument <em>src</em> into the accumulator, propogating the <code>carry</code> flag of <code>p</code> into the calculation.
 The <code>zero</code> and <code>negative</code> p-flags are modified accordingly.
 <code>overflow</code> is set if the two's complement value is outside of representable range (<code>a</code> + <em>src</em> is outside -128..127).
