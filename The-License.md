@@ -1,3 +1,5 @@
+[[Home]] - [[The License]]
+
 This code is released under an MIT license.
 
     Copyright (C) 2011 by Andrew G. Crowell
