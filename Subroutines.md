@@ -1,3 +1,5 @@
+[[The Language Reference]] - [[Subroutines]]
+
 The `call location` statement is quite similar to `goto location` (see [[Branches]]), but it pushes an address on the stack, so it can later pull that off the stack, and `return` to the point directly after the call.
 
 This is useful for the purpose of having structured subroutines and reducing code repetition. A piece of code can set a few "parameter" variables, then `call subroutine`, and the *subroutine* will work, and <code>return</code> when it's done.</p>
