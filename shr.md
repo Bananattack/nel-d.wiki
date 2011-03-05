@@ -11,3 +11,5 @@ This is effectively division by 2. The <code>zero</code> and <code>negative</cod
 <tr><td><code>@zp: shr</code></td><td>0x46, <code>lsr</code></td></tr>
 <tr><td><code>@zp[x]: shr</code></td><td>0x56, <code>lsr</code></td></tr>
 </table>
+
+**See also:** [[shl]], [[rol]], [[ror]]
