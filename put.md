@@ -1,3 +1,5 @@
+[[The Language Reference]] - [[Instructions]] - [[put]]
+
 The command <code>*this*: put *src*</code>, copies the contents of the <em>this</em> into the destination <em>dest</em>. If <em>destination</em> is a register, then the <code>zero</code> and <code>negative</code> flags in <code>p</code> are modified. Otherwise, no p-flags change.
 
 <table>
