@@ -14,3 +14,5 @@ The <code>zero</code> and <code>negative</code> p-flags are modified accordingly
 <tr><td><code>a: addc @[zp[x]]</code></td><td>0x61, <code>adc</code></td></tr>
 <tr><td><code>a: addc @[zp][y]</code></td><td>0x71, <code>adc</code></td></tr>
 </table>
+
+See [[add]] for a useful shorthand for addition without a `carry`.
