@@ -1,3 +1,5 @@
+[[Home]] - [[Acknowledgements]]
+
 In no particular order:
 
 * [6502 Introduction by Andrew Jacobs](http://www.obelisk.demon.co.uk/6502/) for extremely handy instruction charts and breakdown of how the addressing modes and other stuff works.
