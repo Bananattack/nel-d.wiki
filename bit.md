@@ -8,4 +8,6 @@ The <code>overflow</code> is bit 6 of <em>src</em>, <code>carry</code> bit 7 of 
 <tr><th>Usage</th><th>Opcode, 6502 mnemonic</th></tr>
 <tr><td><code>a: bit @direct</code><td>0x24, <code>bit</code></td></tr>
 <tr><td><code>a: bit @zp</code><td>0x2C, <code>bit</code></td></tr>
+
+**See also:** [[and]], [[cmp]]
 </table>
