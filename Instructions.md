@@ -1,3 +1,5 @@
+[[The Language Reference]] - [[Instructions]]
+
 Instructions take the form `receiver: command, command, ... command`. The **receiver** in the instruction statement acts on those **commands** in sequence, first-to-last.
 
 Some commands expect an argument, which are to appear directly after the command name, and others take no argument. The commands that are available depend on the receiver selected. The kinds of argument which each command can take also changes with the receiver.
