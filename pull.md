@@ -9,3 +9,5 @@ If <em>this</em> is <code>p</code>, the processor status flags are changed to th
 <tr><td><code>a: pull</code></td><td>0x68, <code class='mnemonic'>pla</code></td></tr>
 <tr><td><code>p: pull</code></td><td>0x28, <code class='mnemonic'>plp</code></td></tr>
 </table>
+
+**See also:** [[push]]
