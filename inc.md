@@ -11,3 +11,5 @@ The code <code><em>this</em>: inc</code> increments (adds one to) the contents o
 <tr><td><code>@zp: inc</code></td><td>0xE6, <code>inc</code></td></tr>
 <tr><td><code>@zp[x]: inc</code></td><td>0xF6, <code>inc</code></td></tr>
 </table>
+
+**See also:** [[dec]]
