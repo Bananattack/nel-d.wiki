@@ -22,13 +22,13 @@ Here is a stripped down example layout of a program:
             a: push, get x, push, get y, push
             -- ... vblank handler code goes here 
             a: pull, put y, pull, put x, pull
-            rti
+            resume
         
         def irq:
             a: push, get x, push, get y, push
             -- ... IRQ handler code goes here. 
             a: pull, put y, pull, put x, pull
-            rti
+            resume
         
     rom bank 1, 0xE000:
         -- ... some ROM data, etc.
