@@ -1,3 +1,5 @@
+[[The Language Reference]] - [[Package Definitions]]
+
 Packages are named [[scopes|Scoping]]. Basically, they allow grouping of a bunch of symbols into a common bundle. This is useful for keeping code modularly grouped, and reducing name collisions between same-named things, without having to prefix each item where they are declared. They are declared with the syntax `package name`, where **name** is what to call the package, and closed with `end`.
 
 
