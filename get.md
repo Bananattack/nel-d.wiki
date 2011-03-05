@@ -1,4 +1,4 @@
-The command <code>*this*: get *src*</code>, copies the contents of source argument <em>src</em> into <em>this</em>. The <code>zero</code> and <code>negative</code> p-flags are modified accordingly.
+The command <code>*this*: get *src*</code> copies the contents of source argument <em>src</em> into <em>this</em>. The <code>zero</code> and <code>negative</code> p-flags are modified accordingly.
 
 <table>
 <tr><th>Usage</th><th>Compatible Receiver (and Opcode, 6502 mnemonic)</th></tr>
