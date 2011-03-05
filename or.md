@@ -12,3 +12,5 @@ The code <code>a: or *src*</code> performs a bitwise OR of the accumulator with 
 <tr><td><code>a: or @[zp[x]]</code></td><td>0x01, <code>ora</code></td></tr>
 <tr><td><code>a: or @[zp][y]</code></td><td>0x11, <code>ora</code></td></tr>
 </table>
+
+**See also:** [[and]], [[xor]], [[not]]
