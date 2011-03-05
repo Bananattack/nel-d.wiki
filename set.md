@@ -8,3 +8,5 @@ The command <code><em>this</em>: set <em>flag</em></code> sets (turns on) the pr
 <tr><td><code>p: set interrupt</code></td><td>0x78, <code>sei</code></td></tr>
 <tr><td><code>p: set decimal</code></td><td>0xF8, <code>sed</code></td></tr>
 </table>
+
+**See also:** [[unset]]
