@@ -1,3 +1,5 @@
+[[The Language Reference]] - [[Instructions]] - [[subc]]
+
 Subtract the contents of source argument <em>src</em> from the accumulator, using (1 - <code>carry</code>) as a borrow in the calculation. The <code>zero</code> and <code>negative</code> p-flags are modified accordingly. <code>overflow</code> is set if the two's complement value is outside of representable range (<code>a</code> - <em>src</em> is outside -128..127). <code>carry</code> is unset if <code>a</code> - <em>src</em> would need to borrow a bit and overflowed (useful for multi-byte subtracts).
     
 <table>
