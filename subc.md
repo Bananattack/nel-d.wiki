@@ -15,3 +15,5 @@ The command <code>a: subc *src*</code> subtracts the contents of source argument
 </table>
 
 See [[sub]] for a useful shorthand for addition without a borrow (1 - `carry`).
+
+**See also:** [[add]], [[sub]], [[addc]]
