@@ -27,4 +27,4 @@ Here are the addressing modes available to memory terms. Not every instruction c
 
 Zero Page and Absolute
 ----------------------
-If an address in the range `0..255`, it is called a **zero page** address. Otherwise, it is called an **absolute** address.
+If an address is in the range `0..255`, it is called a **zero page** address (requiring 1 byte). Otherwise, it is called an **absolute** address (requiring 2 bytes). Some instructions only take zero page operands, while others only take absolute ones. In the case that an instruction can only take absolute addresses, a zero-page operand is "promoted" to a 2-byte term with the high byte being `0x00`.
