@@ -11,3 +11,5 @@ The code <code><em>this</em>: dec</code> decrements (subtracts one from) the con
 <tr><td><code><em>@zp</em>: dec</code></td><td>0xC6, <code>dec</code></td></tr>
 <tr><td><code><em>@zp[x]</em>: dec</code></td><td>0xD6, <code>dec</code></td></tr>
 </table>
+
+**See also:** [[inc]]
