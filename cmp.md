@@ -1,3 +1,5 @@
+[[The Language Reference]] - [[Instructions]] - [[cmp]]
+
 Compares the contents of <em>this</em> to that of <em>src</em>. This is basically accomplished by a subtraction that does not affect <em>this</em>, but only some flags in <code>p</code>: <code>zero</code>, <code>negative</code>, and <code>carry</code>. Sets <code>zero</code> if <em>this</em> and <em>src</em> are equal, and unsets if they are not. Sets <code>negative</code> if <em>this</em> &gt;= <em>src</em> (signed), and unsets if <em>this</em> &lt; <em>src</em> (signed). Sets <code>carry</code> if <em>this</em> &gt;= <em>src</em> (unsigned), and unsets if <em>this</em> &lt; <em>src</em> (unsigned).
     
 <table>
