@@ -27,4 +27,4 @@ Here are the addressing modes available to memory terms. Not every instruction c
 
 Zero Page and Absolute
 ----------------------
-If an address in the range `0..255`, it is said to be a **zero page** address. If an address is outside the zero page, it is said to be **absolute**.
+If an address in the range `0..255`, it is called a **zero page** address. Otherwise, it is called an **absolute** address.
