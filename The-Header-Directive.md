@@ -22,8 +22,8 @@ Example
 -------
 Here is one example of an possible header directive:
     ines:
-        mapper = 4, -- MMC3
-        prg = 32, -- 32 x 16K PRG ROM chunks
-        chr = 32, -- 32 x 8K CHR ROM chunks
-        mirroring = 0 -- Horizontally mirrored.
-        battery = 1 -- Has save RAM.
+        mapper = 4, // MMC3
+        prg = 32, // 32 x 16K PRG ROM chunks
+        chr = 32, // 32 x 8K CHR ROM chunks
+        mirroring = 0 // Horizontally mirrored.
+        battery = 1 // Has save RAM.
