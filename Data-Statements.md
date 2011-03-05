@@ -1,3 +1,5 @@
+[[The Language Reference]] - [[Data Statements]]
+
 Data statements are used to write values into the ROM. They have the form `storage: item, item, ... item`, where **storage** is either `byte` (1 byte) or `word` (2 byte), and each **item** is a value to write. The items are padded with zeroes to the storage unit's size.
 
 Items can be [[constant expressions|Constant Expressions]], with each value fitting into one storage unit. A `byte` can allow the unsigned integer values `0..255`, and a `word` can permit the values `0..65535`
