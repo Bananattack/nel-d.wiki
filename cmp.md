@@ -11,3 +11,5 @@ Compares the contents of <em>this</em> to that of <em>src</em>. This is basicall
 <tr><td><code><em>this</em>: cmp @[zp[x]]</code></td><td><code>a</code> (0xC1, <code class='mnemonic'>cmp</code>)</td></tr>
 <tr><td><code><em>this</em>: cmp @[zp][y]</code></td><td><code>a</code> (0xD1, <code class='mnemonic'>cmp</code>)</td></tr>
 </table>
+
+**See also:** [[sub]], [[subc]]
