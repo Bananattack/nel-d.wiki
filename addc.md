@@ -18,3 +18,5 @@ The <code>zero</code> and <code>negative</code> p-flags are modified accordingly
 </table>
 
 See [[add]] for a useful shorthand for addition without a `carry`.
+
+**See also:** [[add]], [[sub]], [[subc]]
