@@ -12,4 +12,4 @@ This is effectively multiplication by 2. The <code>zero</code> and <code>negativ
 <tr><td><code>@zp[x]: shl</code></td><td>0x16, <code>asl</code></td></tr>
 </table>
 
-**See also:** [[shl]]
+**See also:** [[shr]], [[rol]], [[ror]]
