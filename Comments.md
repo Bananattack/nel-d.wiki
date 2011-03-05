@@ -1,3 +1,5 @@
+[[The Language Reference]] - [[Comments]]
+
 Comments are a means for the user to indicate to the compiler that a particular portion of text should be skipped over and not parsed. This can be useful for documentation, especially in low-level programming. It can also be handy for debugging, to comment out a section of code in order to narrow down a bug.
 
 Comments come in two flavors. Both are ripped straight from C++ -- why change what works?
