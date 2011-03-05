@@ -25,4 +25,6 @@ Here are the addressing modes available to memory terms. Not every instruction c
 * `@[expr[x]]` - **Indexing (by X) Indirect** - Indirectly addresses a value retreived by indexing the zero page. 1 byte for term.
 * `@[expr][y]` - **Indirect Indexing (by Y)** - Indexes a location that is indirectly addressesed by a value in the zero page. 1 byte for term.
 
+Zero Page and Absolute
+----------------------
 If an address in the range `0..255`, it is said to be a **zero page** address. If an address is outside the zero page, it is said to be **absolute**.
