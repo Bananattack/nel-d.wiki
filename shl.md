@@ -5,9 +5,9 @@ This is effectively multiplication by 2. The <code>zero</code> and <code>negativ
 
 <table>
 <tr><th>Usage</th><th>Opcode, 6502 mnemonic</th></tr>
-<tr><td><code><em>a</em>: shl</code></td><td>0x0A, <code>asl</code></td></tr>
-<tr><td><code><em>@direct</em>: shl</code></td><td>0x0E, <code>asl</code></td></tr>
-<tr><td><code><em>@direct[x]</em>: shl</code></td><td>0x1E, <code>asl</code></td></tr>
-<tr><td><code><em>@zp</em>: shl</code></td><td>0x06, <code>asl</code></td></tr>
-<tr><td><code><em>@zp[x]</em>: shl</code></td><td>0x16, <code>asl</code></td></tr>
+<tr><td><code>a: shl</code></td><td>0x0A, <code>asl</code></td></tr>
+<tr><td><code>@direct: shl</code></td><td>0x0E, <code>asl</code></td></tr>
+<tr><td><code>@direct[x]: shl</code></td><td>0x1E, <code>asl</code></td></tr>
+<tr><td><code>@zp: shl</code></td><td>0x06, <code>asl</code></td></tr>
+<tr><td><code>@zp[x]: shl</code></td><td>0x16, <code>asl</code></td></tr>
 </table>
