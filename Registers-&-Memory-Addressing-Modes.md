@@ -1,3 +1,5 @@
+[[The Language Reference]] - [[Registers & Memory Addressing Modes]]
+
 This page summarizes the registers and memory addressing modes available to the 6502.
 
 Registers
