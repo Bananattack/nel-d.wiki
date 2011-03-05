@@ -13,3 +13,5 @@ The command <code>a: xor *src*</code> performs a bitwise XOR (exclusive OR) of t
 <tr><td><code>a: xor @[zp[x]]</code><td>0x41, <code>xor</code></td></tr>
 <tr><td><code>a: xor @[zp][y]</code><td>0x51, <code>xor</code></td></tr>
 </table>
+
+**See also:** [[or]], [[and]], [[not]]
