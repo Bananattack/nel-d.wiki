@@ -1,3 +1,5 @@
+[[The Language Reference]] - [[Interrupts]]
+
 Interrupts are an important kind of software routine which are triggered when special events occur. These events include a system reset, non-maskable interrupt (NMI, called when NES's vblank interval is reached), or interrupt request (IRQ, which has miscellaneous uses). There is a jump table located at the high memory addresses 0xFFFA .. 0xFFFF which determine what code is called by each event.
 
 Code will contain a snippet like this to setup the interrupt table:
