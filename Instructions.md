@@ -11,4 +11,4 @@ Below is the list of the command availability for each receiver.
 * `p` - **Processor Status** - [[set]], [[unset]], [[push]], [[pull]].
 * <code>M*</code> - **Memory Term** - [[get]], [[put]], [[inc]], [[dec]], [[shl]], [[shr]], [[rol]], [[ror]].
 
-\*M is just a generalization for expressing the several kinds of memory addressing operands available on the 6502, without explicitly stating each one. You will see this used a few times.
+\*M is just a short-hand generalization for expressing the several kinds of memory addressing operands available on the 6502, without explicitly stating each one. You will see this used a few times.
