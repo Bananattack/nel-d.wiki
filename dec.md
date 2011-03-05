@@ -4,10 +4,10 @@ The code <code><em>this</em>: dec</code> decrements (subtracts one from) the con
 
 <table>
 <tr><th>Usage</th><th>Opcode, 6502 mnemonic</th></tr>
-<tr><td><code><em>x</em>: dec</code></td><td>0xCA, <code class='mnemonic'>dex</code></td></tr>
-<tr><td><code><em>y</em>: dec</code></td><td>0x88, <code class='mnemonic'>dey</code></td></tr>
-<tr><td><code><em>@direct</em>: dec</code></td><td>0xCE, <code class='mnemonic'>dec</code></td></tr>
-<tr><td><code><em>@direct[x]</em>: dec</code></td><td>0xDE, <code class='mnemonic'>dec</code></td></tr>
-<tr><td><code><em>@zp</em>: dec</code></td><td>0xC6, <code class='mnemonic'>dec</code></td></tr>
-<tr><td><code><em>@zp[x]</em>: dec</code></td><td>0xD6, <code class='mnemonic'>dec</code></td></tr>
+<tr><td><code><em>x</em>: dec</code></td><td>0xCA, <code>dex</code></td></tr>
+<tr><td><code><em>y</em>: dec</code></td><td>0x88, <code>dey</code></td></tr>
+<tr><td><code><em>@direct</em>: dec</code></td><td>0xCE, <code>dec</code></td></tr>
+<tr><td><code><em>@direct[x]</em>: dec</code></td><td>0xDE, <code>dec</code></td></tr>
+<tr><td><code><em>@zp</em>: dec</code></td><td>0xC6, <code>dec</code></td></tr>
+<tr><td><code><em>@zp[x]</em>: dec</code></td><td>0xD6, <code>dec</code></td></tr>
 </table>
