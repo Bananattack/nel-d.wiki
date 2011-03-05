@@ -1,6 +1,6 @@
 [[The Language Reference]] - [[Instructions]] - [[xor]]
 
-The command `a: xor src` performs a bitwise XOR (exclusive OR) of the accumulator with contents of source argument <em>src</em>. The <code>zero</code> and <code>negative</code> p-flags are modified accordingly.
+The command <code>a: xor *src*</code> performs a bitwise XOR (exclusive OR) of the accumulator with contents of source argument <em>src</em>. The <code>zero</code> and <code>negative</code> p-flags are modified accordingly.
 
 <table>
 <tr><th>Usage</th><th>Opcode, 6502 mnemonic</th></tr>
