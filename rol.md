@@ -11,3 +11,5 @@ The <code>zero</code> and <code>negative</code> p-flags are modified accordingly
 <tr><td><code>@zp: rol</code></td><td>0x26, <code>rol</code></td></tr>
 <tr><td><code>@zp[x]: rol</code></td><td>0x36, <code>rol</code></td></tr>
 </table>
+
+**See also:** [[shl]], [[shr]], [[ror]]
