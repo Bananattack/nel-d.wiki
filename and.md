@@ -13,3 +13,5 @@ The command <code>a: and *src*</code> performs a bitwise AND of the accumulator 
 <tr><td><code>a: and @[zp[x]]</code><td>0x21, <code>and</code></td></tr>
 <tr><td><code>a: and @[zp][y]</code><td>0x31, <code>and</code></td></tr>
 </table>
+
+**See also:** [[or]], [[xor]], [[not]]
