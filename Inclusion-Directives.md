@@ -1,3 +1,5 @@
+[[The Language Reference]] - [[Inclusion Directives]]
+
 In the interest of keep code tidy and separated, people often split their programs into multiple source files. To include the contents of another file, use the `include` directive. It has the form `include 'filename'`.
 
 Notes
