@@ -9,3 +9,5 @@ The command <code><em>this</em>: unset <em>flag</em></code> unsets (turns off) t
 <tr><td><code>p: unset decimal</code></td><td>0xD8, <code>cld</code></td></tr>
 <tr><td><code>p: unset overflow</code></td><td>0xB8, <code>clv</code></td></tr>
 </table>
+
+**See also:** [[set]]
