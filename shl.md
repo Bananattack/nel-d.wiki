@@ -11,3 +11,5 @@ This is effectively multiplication by 2. The <code>zero</code> and <code>negativ
 <tr><td><code>@zp: shl</code></td><td>0x06, <code>asl</code></td></tr>
 <tr><td><code>@zp[x]: shl</code></td><td>0x16, <code>asl</code></td></tr>
 </table>
+
+**See also:** [[shl]]
