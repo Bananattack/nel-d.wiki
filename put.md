@@ -19,4 +19,5 @@ The command <code>*this*: put *src*</code>, copies the contents of the <em>this<
 </table>
 <br>
 \* The code <code><em>M</em>: put <em>register</em></code> is just an alias for <code><em>register</em>: get <em>M</em></code>, and as a result, the <code>zero</code> and <code>negative</code> p-flags will be modified. The documentation for [[get]] should be consulted for further info.
-    
+
+**See also:** [[get]]
