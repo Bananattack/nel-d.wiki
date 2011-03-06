@@ -13,6 +13,5 @@ where args can can be one of the following:
 
 For example, to compile "test.nel", you could simply type:
     nel test.nel
-    
+
 If the file successfully compiles, this will output a file named test.nes.
-To actually write programs in this language, I recommend reading the manual.
