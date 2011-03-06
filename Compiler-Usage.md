@@ -1,6 +1,6 @@
 [[Home]] - [[Compiler Usage]]
 
-Usage: `nel [... arg]`<br>
+Usage: `./nel [... arg]`<br>
 where args can can be one of the following:
 
 * `input_filename` -
@@ -11,7 +11,6 @@ where args can can be one of the following:
 * `-h` or `--help` -
   A usage message, similar to the descriptions on this page.
 
-For example, to compile "test.nel", you could simply type:
-    nel test.nel
+For example, to compile "test.nel", you could simply run `./nel test.nel`
 
 If the file successfully compiles, this will output a file named test.nes.
