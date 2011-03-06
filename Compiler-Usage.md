@@ -9,4 +9,4 @@ where args can can be one of the following:
   The name of the .nes rom file to generate.
   (defaults to `input_filename` + '.nes').
 * `-h` or `--help` -
-  A usage message.
+  A usage message, similar to the descriptions on this page.
