@@ -11,6 +11,4 @@ where args can can be one of the following:
 * `-h` or `--help` -
   A usage message, similar to the descriptions on this page.
 
-For example, to compile "test.nel", you could simply run `nel test.nel`.
-
-If the file successfully compiles, this will output a file named test.nes.
+For example, to compile "test.nel", you could simply run `nel test.nel`. If the file successfully compiles, this will output a file named test.nes.
