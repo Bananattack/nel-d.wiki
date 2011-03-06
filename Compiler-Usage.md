@@ -8,5 +8,5 @@ where args can can be one of the following:
 * `-o output_filename` -
   The name of the .nes rom file to generate.
   (defaults to `input_filename` + '.nes').
-* `-h, --help` -
+* `-h` or `--help` -
   This helpful mesage.
