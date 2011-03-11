@@ -36,7 +36,7 @@ Precedence
 ----------
 The precedence for these is the same as C, for better or worse (highest precedence to lowest):
 
-* `(` `)` `!`
+* `( expr )` `!`
 * `*`  `/`  `%`
 * `+`  `-`
 * `<<` `>>`
