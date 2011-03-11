@@ -38,13 +38,13 @@ Precedence
 ----------
 The precedence for these is the same as C, for better or worse (highest precedence to lowest):
 
-* `( expr )`, `!`, `<`, `>` - Unary
-* `*`,  `/`,  `%` - Multiplication and Division
-* `+`,  `-` - Addition and Subtraction
-* `<<` `>>` - Shifting
-* `<` `<=` `<>` `>` `>=` `=` - Comparison
-* `&` - Bitwise AND
-* `^` - Bitwise XOR
-* `|` - Bitwise OR
-* `&&` - Logical AND
-* `||` - Logical OR
+* `( expr )`, `!`, `<`, `>` - Unary (right-to-left)
+* `*`,  `/`,  `%` - Multiplication and Division (left-to-right)
+* `+`,  `-` - Addition and Subtraction (left-to-right)
+* `<<` `>>` - Shifting (left-to-right)
+* `<` `<=` `<>` `>` `>=` `=` - Comparison (left-to-right)
+* `&` - Bitwise AND (left-to-right)
+* `^` - Bitwise XOR (left-to-right)
+* `|` - Bitwise OR (left-to-right)
+* `&&` - Logical AND (left-to-right)
+* `||` - Logical OR (left-to-right)
