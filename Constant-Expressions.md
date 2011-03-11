@@ -4,21 +4,33 @@ Constant expressions are a combination of constant numeric terms. Depending on t
 
 Constant expressions can consist of terms, and (optionally) operations between those terms. Terms can be [[integers|Integer Literals]], the offsets of [[variables|Variable Definitions]] and [[labels|Label Definitions]], and the values of [[named constants|Constant Definitions]].
 
-Operators
----------
+Binary Operators
+----------------
 The following operators are supported for constant expressions.
 
-* `+`: addition
-* `-`: subtraction
-* `*`: multiplication
-* `/`: division
-* `%`: modulo
-* `|`: bitwise or
-* `&`: bitwise and
-* `^`: bitwise xor
-* `<<`: logical bitwise shift left
-* `>>`: logical bitwise shift right
-Operations at the moment are only binary operations. This means that unary negation (logical or arithmetic), does not exist. But you can do everything without this, with a bit of xor `^` magic instead.
+* `a + b`: addition
+* `a - b`: subtraction
+* `a * b`: multiplication
+* `a / b`: division
+* `a % b`: modulo
+* `a | b`: bitwise or
+* `a & b`: bitwise and
+* `a ^ b`: bitwise xor
+* `a << b`: bitwise shift left
+* `a >> b`: bitwise shift right
+* `a < b`: less than
+* `a <= b`: less than or equal
+* `a > b`: greater than
+* `a >= b`: greater than or equal
+* `a = b`: equal
+* `a <> b`: not equal
+* `a || b`: logical or
+* `a && b`: logical and
+
+Unary Operators
+---------------
+* `(expr)`: brackets
+* `not expr`: logical not
 
 Precedence
 ----------
@@ -30,7 +42,3 @@ The precedence for these is the same as C, for better or worse (highest preceden
 * `&`
 * `^`
 * `|`
-
-Grouping
---------
-Use brackets `(` and `)` to group arithmetic terms together, which will affect evaluation order.
