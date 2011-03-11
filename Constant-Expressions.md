@@ -38,7 +38,8 @@ Precedence
 ----------
 The precedence for these is the same as C, for better or worse (highest precedence to lowest):
 
-* `( expr )`, `!`, `<`, `>` - Unary (right-to-left)
+* `( expr )` - Brackets
+* `!`, `<`, `>` - Unary (right-to-left)
 * `*`,  `/`,  `%` - Multiplication and Division (left-to-right)
 * `+`,  `-` - Addition and Subtraction (left-to-right)
 * `<<` `>>` - Shifting (left-to-right)
