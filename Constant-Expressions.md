@@ -8,31 +8,31 @@ Binary Operators
 ----------------
 The following operators are supported for constant expressions.
 
-* `a + b`: Addition
-* `a - b`: Subtraction
-* `a * b`: Multiplication
-* `a / b`: Division
-* `a % b`: Modulo
-* `a | b`: Bitwise OR
-* `a & b`: Bitwise AND
-* `a ^ b`: Bitwise XOR
-* `a << b`: Bitwise Shift Left
-* `a >> b`: Bitwise Shift Right
-* `a < b`: Less-Than comparison
-* `a <= b`: Less-Than-or-Equal comparison
-* `a > b`: Greater-Than comparison
-* `a >= b`: Greater-Than-or-Equal Comparison
-* `a = b`: Equality Comparison
-* `a <> b`: Inequality Comparison
-* `a || b`: Logical OR (shortcircuited)
-* `a && b`: Logical AND (shortcircuited)
+* `a + b` - Addition
+* `a - b` - Subtraction
+* `a * b` - Multiplication
+* `a / b` - Division
+* `a % b` - Modulo
+* `a | b` - Bitwise OR
+* `a & b` - Bitwise AND
+* `a ^ b` - Bitwise XOR
+* `a << b` - Bitwise Shift Left
+* `a >> b` - Bitwise Shift Right
+* `a < b` - Less-Than comparison
+* `a <= b` - Less-Than-or-Equal comparison
+* `a > b` - Greater-Than comparison
+* `a >= b` - Greater-Than-or-Equal Comparison
+* `a = b` - Equality Comparison
+* `a <> b` - Inequality Comparison
+* `a || b` - Logical OR (shortcircuited)
+* `a && b` - Logical AND (shortcircuited)
 
 Unary Operators
 ---------------
-* `( expr )`: brackets
-* `!expr`: logical not
-* `<expr`: Mask Low Byte (equivalent to `expr & 0xFF`)
-* `>expr`: Mask High Byte (equivalent to `expr >> 8`)
+* `( expr )` - Brackets
+* `!expr` - Logical NOT
+* `<expr` - Mask Low Byte (equivalent to `expr & 0xFF`)
+* `>expr` - Mask High Byte (equivalent to `expr >> 8`)
 
 Precedence
 ----------
