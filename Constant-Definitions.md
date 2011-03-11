@@ -4,7 +4,7 @@ Constant definitions are used to bind a name to a constant expression. This can 
 
 The constant definition can optionally include a **size**, of either `byte` or `word`, to constraint the values a constant can take on. This gives an extended syntax of `let name : size = expr`. The constraint is evaluated when the constant's expression is evaluated, which isn't until it's referenced somewhere.
 
-All constants are by default `word`. If this value is declared as a word but evaluates within the range `0..255`, nel is still smart enough to take advantage of this fact where it matters.
+All constants are by default `word`. If this value is declared as a word but evaluates within the range `0..255`, nel is still smart enough to take advantage of this when it matters.
 
 Example
 -------
