@@ -8,43 +8,43 @@ Binary Operators
 ----------------
 The following operators are supported for constant expressions.
 
-* `a + b`: addition
-* `a - b`: subtraction
-* `a * b`: multiplication
-* `a / b`: division
-* `a % b`: modulo
-* `a | b`: bitwise or
-* `a & b`: bitwise and
-* `a ^ b`: bitwise xor
-* `a << b`: bitwise shift left
-* `a >> b`: bitwise shift right
-* `a < b`: less than comparison
-* `a <= b`: less than or equal comparison
-* `a > b`: greater than comparison
-* `a >= b`: greater than or equal comparison
-* `a = b`: equality comparison
-* `a <> b`: inequality comparison
-* `a || b`: logical or (shortcircuited)
-* `a && b`: logical and (shortcircuited)
+* `a + b`: Addition
+* `a - b`: Subtraction
+* `a * b`: Multiplication
+* `a / b`: Division
+* `a % b`: Modulo
+* `a | b`: Bitwise OR
+* `a & b`: Bitwise AND
+* `a ^ b`: Bitwise XOR
+* `a << b`: Bitwise Shift Left
+* `a >> b`: Bitwise Shift Right
+* `a < b`: Less-Than comparison
+* `a <= b`: Less-Than-or-Equal comparison
+* `a > b`: Greater-Than comparison
+* `a >= b`: Greater-Than-or-Equal Comparison
+* `a = b`: Equality Comparison
+* `a <> b`: Inequality Comparison
+* `a || b`: Logical OR (shortcircuited)
+* `a && b`: Logical AND (shortcircuited)
 
 Unary Operators
 ---------------
 * `( expr )`: brackets
 * `!expr`: logical not
-* `<expr`: mask low (equivalent to `expr & 0xFF`)
-* `>expr`: mask high (equivalent to `expr >> 8`)
+* `<expr`: Mask Low Byte (equivalent to `expr & 0xFF`)
+* `>expr`: Mask High Byte (equivalent to `expr >> 8`)
 
 Precedence
 ----------
 The precedence for these is the same as C, for better or worse (highest precedence to lowest):
 
-* `( expr )` `!` `<` `>` unary
-* `*`  `/`  `%`
-* `+`  `-`
-* `<<` `>>`
-* `<` `<=` `<>` `>` `>=` `=`
-* `&`
-* `^`
-* `|`
-* `&&`
-* `||`
+* `( expr )`, `!`, `<`, `>` - Unary
+* `*`,  `/`,  `%` - Multiplication and Division
+* `+`,  `-` - Addition and Subtraction
+* `<<` `>>` - Shifting
+* `<` `<=` `<>` `>` `>=` `=` - Comparison
+* `&` - Bitwise AND
+* `^` - Bitwise XOR
+* `|` - Bitwise OR
+* `&&` - Logical AND
+* `||` - Logical OR
