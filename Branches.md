@@ -20,14 +20,17 @@ The `condition` can be prefixed by `not` to negate the flag, and branch when thi
 
 These are possible **conditions** for use with `goto location when condition`:
 
-* `carry` (Opcode `0xB0`, 6502 mnemonic `bcs`) - To branch when carry flag is set.
-* `not carry` (Opcode `0x90`, 6502 mnemonic `bcc`) - To branch when carry flag is unset.
-* `zero` (Opcode `0xF0`, 6502 mnemonic `beq`) - To branch when zero flag is set.
-* `not zero` (Opcode `0xD0`, 6502 mnemonic `bne`)  - To branch when zero flag is unset.
-* `overflow` (Opcode `0x70`, 6502 mnemonic `bvs`) - To branch when overflow flag is set.
-* `not overflow` (Opcode `0x50`, 6502 mnemonic `bvc`) - To branch when overflow is unset.
-* `negative` (Opcode `0x30`, 6502 mnemonic `bmi`) - To branch when negative flag is set.
-* `not negative` (Opcode `0x10`, 6502 mnemonic `bpl`) - To branch when negative flag is unset.
+<table>
+<tr><th>Condition</th><th>Opcode, Mnemonic</th></tr>
+<tr><td><code>carry</code></td><td>(Opcode 0xB0, 6502 mnemonic <code>bcs</code>)</td></tr>
+<tr><td><code>not carry</code></td><td>(Opcode 0x90, 6502 mnemonic <code>bcc</code>)</td></tr>
+<tr><td><code>zero</code></td><td>(Opcode 0xF0, 6502 mnemonic <code>beq</code>)</td></tr>
+<tr><td><code>not zero</code></td><td>(Opcode 0xD0, 6502 mnemonic <code>bne</code>)</td></tr>
+<tr><td><code>overflow</code></td><td>(Opcode 0x70, 6502 mnemonic <code>bvs</code>)</td></tr>
+<tr><td><code>not overflow</code></td><td>(Opcode 0x50, 6502 mnemonic <code>bvc</code>)</td></tr>
+<tr><td><code>negative</code></td><td>(Opcode 0x30, 6502 mnemonic <code>bmi</code>)</td></tr>
+<tr><td><code>not negative</code></td><td>(Opcode 0x10, 6502 mnemonic <code>bpl</code>)</td></tr>
+</table>
 <br> 
 If you need to jump further than the default `-128 .. 127` bytes, then you should replace code that looks like this:
     goto foo when condition
