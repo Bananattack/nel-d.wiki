@@ -24,8 +24,8 @@ The following operators are supported for constant expressions.
 * `a >= b`: greater than or equal comparison
 * `a = b`: equality comparison
 * `a <> b`: inequality comparison
-* `a || b`: logical or
-* `a && b`: logical and
+* `a || b`: logical or (shortcircuited)
+* `a && b`: logical and (shortcircuited)
 
 Unary Operators
 ---------------
