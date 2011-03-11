@@ -30,7 +30,7 @@ The following operators are supported for constant expressions.
 Unary Operators
 ---------------
 * `(expr)`: brackets
-* `not expr`: logical not
+* `!expr`: logical not
 
 Precedence
 ----------
