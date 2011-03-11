@@ -29,16 +29,19 @@ The following operators are supported for constant expressions.
 
 Unary Operators
 ---------------
-* `(expr)`: brackets
+* `( expr )`: brackets
 * `!expr`: logical not
 
 Precedence
 ----------
 The precedence for these is the same as C, for better or worse (highest precedence to lowest):
-
+* `(` `)` `!`
 * `*`  `/`  `%`
 * `+`  `-`
 * `<<` `>>`
+* `<` `<=` `<>` `>` `>=` `=`
 * `&`
 * `^`
 * `|`
+* `&&`
+* `||`
