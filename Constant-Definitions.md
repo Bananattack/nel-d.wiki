@@ -1,6 +1,6 @@
 [[The Language Reference]] - [[Constant Definitions]]
 
-Constant definitions are used to bind a name to a constant expression. This can reduce on the amount of magic numbers appearing in code. These don't require any ROM space where they're defined, and instead are substituted into whatever expressions that use them. This is accomplished by `let name = expr`, where **name** is what to call this constant, and **expr** is the value to bind to it.
+Constant definitions are used to bind a name to a constant expression. This can reduce on the amount of magic numbers appearing in code. These don't require any ROM space where they're *defined*, but are instead are substituted into whatever expressions that use them. This is accomplished by `let name = expr`, where **name** is what to call this constant, and **expr** is the value to bind to it.
 
 The constant definition can optionally include a **size**, of either `byte` or `word`, to constraint the values a constant can take on. This gives an extended syntax of `let name : size = expr`. The constraint is evaluated when the constant's expression is evaluated, which isn't until it's referenced somewhere.
 
