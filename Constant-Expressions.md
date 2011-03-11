@@ -18,12 +18,12 @@ The following operators are supported for constant expressions.
 * `a ^ b`: bitwise xor
 * `a << b`: bitwise shift left
 * `a >> b`: bitwise shift right
-* `a < b`: less than
-* `a <= b`: less than or equal
-* `a > b`: greater than
-* `a >= b`: greater than or equal
-* `a = b`: equal
-* `a <> b`: not equal
+* `a < b`: less than comparison
+* `a <= b`: less than or equal comparison
+* `a > b`: greater than comparison
+* `a >= b`: greater than or equal comparison
+* `a = b`: equality comparison
+* `a <> b`: inequality comparison
 * `a || b`: logical or
 * `a && b`: logical and
 
