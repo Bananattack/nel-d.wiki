@@ -31,6 +31,8 @@ Unary Operators
 ---------------
 * `( expr )`: brackets
 * `!expr`: logical not
+* `<expr`: mask low (equivalent to `expr & 0xFF`)
+* `>expr`: mask high (equivalent to `expr >> 8`)
 
 Precedence
 ----------
