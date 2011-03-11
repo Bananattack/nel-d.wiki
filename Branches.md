@@ -22,10 +22,10 @@ These are possible **conditions** for use with `goto location when condition`:
 
 <table>
 <tr><th>Condition</th><th>Opcode, Mnemonic</th></tr>
-<tr><td><code>carry</code></td><td>(Opcode 0xB0, 6502 mnemonic <code>bcs</code>)</td></tr>
-<tr><td><code>not carry</code></td><td>(Opcode 0x90, 6502 mnemonic <code>bcc</code>)</td></tr>
-<tr><td><code>zero</code></td><td>(Opcode 0xF0, 6502 mnemonic <code>beq</code>)</td></tr>
-<tr><td><code>not zero</code></td><td>(Opcode 0xD0, 6502 mnemonic <code>bne</code>)</td></tr>
+<tr><td><code>carry</code> or <code>&gt;=</code></td><td>(Opcode 0xB0, 6502 mnemonic <code>bcs</code>)</td></tr>
+<tr><td><code>not carry</code> or <code>&lt;</code></td><td>(Opcode 0x90, 6502 mnemonic <code>bcc</code>)</td></tr>
+<tr><td><code>zero</code> or <code>=</code></td><td>(Opcode 0xF0, 6502 mnemonic <code>beq</code>)</td></tr>
+<tr><td><code>not zero</code> or <code>&lt;&gt;</code></td><td>(Opcode 0xD0, 6502 mnemonic <code>bne</code>)</td></tr>
 <tr><td><code>overflow</code></td><td>(Opcode 0x70, 6502 mnemonic <code>bvs</code>)</td></tr>
 <tr><td><code>not overflow</code></td><td>(Opcode 0x50, 6502 mnemonic <code>bvc</code>)</td></tr>
 <tr><td><code>negative</code></td><td>(Opcode 0x30, 6502 mnemonic <code>bmi</code>)</td></tr>
