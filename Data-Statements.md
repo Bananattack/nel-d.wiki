@@ -9,6 +9,7 @@ Items can also be [[string literals|String Literals]]. Strings are treated as a 
 Example
 -------
 Here are some examples of data statements:
+
     def message:
         byte: "Hello World!\0"
     def powers_of_three:
