@@ -9,6 +9,7 @@ Some cartridge mappers allow additional on-cart RAM outside of `0x000 .. 0x7FF`,
 Example
 -------
 Here are some variable definitions:
+
     ram 0x00:
         var pointer : word
         var playerX, playerY : word
