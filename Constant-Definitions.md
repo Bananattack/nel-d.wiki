@@ -9,6 +9,7 @@ All constants by default have a size of `word`. However, if a constant is declar
 Example
 -------
 This is an example of some constant definitions:
+
     let ppu_ctrl = 0x2000
     let ppu_mask : word = 0x2001
     let ppu_stat : word = 0x2002
