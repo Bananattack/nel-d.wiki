@@ -19,12 +19,12 @@ This is an example of some constant definitions:
     def palette: begin
         let BACKGROUND : byte = 0x0F
         byte:
-            -- Tiles
+            // Tiles
             BACKGROUND, 0x10, 0x11, 0x30,
             BACKGROUND, 0x10, 0x11, 0x19,
             BACKGROUND, 0x0F, 0x0F, 0x0F,
             BACKGROUND, 0x0F, 0x0F, 0x0F,
-            -- Sprites
+            // Sprites
             BACKGROUND, 0x0F, 0x17, 0x37,
             BACKGROUND, 0x0F, 0x11, 0x21,
             BACKGROUND, 0x0F, 0x05, 0x05,
