@@ -5,5 +5,6 @@ Sometimes, when you have certain kinds of resources, such as image data, it can 
 Example
 -------
 This is an example of binary embedding:
+
     def monster_sprite:
         embed 'monster.chr'
