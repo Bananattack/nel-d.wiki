@@ -7,6 +7,7 @@ A label is given a value based on the where it is defined within the bank, with 
 Example
 -------
 This uses some label definitions:
+
     def reset: begin
         p: unset decimal, set interrupt
         x: get #0xFF, put s, inc
