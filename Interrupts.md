@@ -3,12 +3,14 @@
 Interrupts are an important kind of software routine which are triggered when special events occur. These events include a system reset, non-maskable interrupt (NMI, called when NES's vblank interval is reached), or interrupt request (IRQ, which has miscellaneous uses). There is a jump table located at the high memory addresses 0xFFFA .. 0xFFFF which determine what code is called by each event.
 
 Code will contain a snippet like this to setup the interrupt table:
+
     rom 0xFFFA:
         word: nmi, reset, irq
 
 This *must* be done, or else there is no way to start the ROM or handle necessary interrupts. Some code will point *irq* to 0, because they don't use interrupts, but you need to be extremely careful to ensure that interrupts are off if you do that (or else it could start running code based on RAM values, which is probably not a good idea).
 
 Here is a stripped down example layout of a program:
+
     rom bank 0, 0xC000:
         def reset:
             p: unset decimal, set interrupt
