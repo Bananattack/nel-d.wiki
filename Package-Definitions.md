@@ -28,6 +28,7 @@ Declaring a package:
     end
 
 An example of a code snippet, using the above package:
+
     def reset: begin
         p: unset decimal, set interrupt
         x: get #0xff, put s, inc, put @ppu.ctrl, put @ppu.mask
