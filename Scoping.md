@@ -11,6 +11,7 @@ Scopes get access to all locals in their parent scope, but new definitions insid
 Example
 -------
 Here are some cheesy examples of scoping blocks:
+
     let x = 10
     let y = 13
     begin
