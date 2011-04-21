@@ -10,6 +10,7 @@ Packages extend previous package definitions of the same name in the same scope,
 Example
 -------
 Declaring a package:
+
     package ppu
         package oam
             let address = 0x2003
