@@ -13,6 +13,7 @@ Table of Contents
 * Definitions
     - [[Label Definitions]], using the `def` keyword to point to a particular section.
     - [[Constant Definitions]], using the `let` keyword.
+    - [[Enumeration Definitions]], using the `enum` keyword.
     - [[Variable Definitions]], using the `var` keyword.
     - [[Scoping]], using a `begin` / `end` block.
     - [[Package Definitions]], using a `package` block.
