@@ -6,7 +6,7 @@ By writing `enum: name, name, name`, you can define several constants at once, w
 
 You can also optionally specify exact values to some of the constants defined by an `enum` statement, like `enum: name = expr, name, name`, where **expr** is a value to assign the constant, and every constant declared without a value takes its previous constant's value and increments it by 1.
 
-Enums can optionally have an explicit size specifier (`byte` or `word`), like `enum: byte: name, name`, which will ensure that referenced enums are within the specified range. It defaults to `word` if omitted. If a constant is declared as `word`-sized but evaluates within the range `0..255`, nel is still smart enough to take advantage of this when it matters.
+The enum definition can optionally include a **size**, of either `byte` or `word`, to constraint the values each enumerated constant can take on, as in the form `enum: size: name, name, name`. It defaults to `word` if omitted. If a constant is declared as `word`-sized but evaluates within the range `0..255`, nel is still smart enough to take advantage of this when it matters.
 
 Example
 -------
