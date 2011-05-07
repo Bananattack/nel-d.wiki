@@ -16,3 +16,10 @@ While statements provide a convenient way to generate to write loops that execut
             goto while_loop
         def end_while
     end
+
+If you prefer, you can use `do` instead of `then` after the `while`'s condition:
+
+    x: get #30
+    while not zero do
+        x: dec
+    end
