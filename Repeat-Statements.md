@@ -1,3 +1,30 @@
 [[The Language Reference]] - [[Repeat Statements]]
 
-TODO
+Repeat statements provide a convenient way to generate to write loops that execute once, and then repeat as long their condition is true. They have the form <code>repeat <em>...statements</em> until <em>condition</em></code>, where <b>statements</b> consist of the code to execute one or more times as long as the condition is true, and <b>condition</b> is a condition argument, similar to one that could be passed to `[[goto ... when |Branches]]`.
+
+    x: get #30
+    repeat
+        x: dec
+    until zero
+
+    // This code is equivalent to the above, except that the labels are completely private in the former.
+    x: get #30
+    begin
+        def loop:
+            x: dec
+            goto loop when not zero
+    end
+
+Infinite Repetiton
+------------------
+
+If you wish to repeat a loop unconditionally, you can use the form `repeat <em>...statements</em> end`, where <strong>statements</strong> are the code to repeat unconditionally. You can still break out of the loop by other means, such as a goto statement.
+
+    repeat
+        call player.move
+    end
+
+    // Equivalent to the above, but with private label:
+    def loop:
+        call player.move
+        goto loop
