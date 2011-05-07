@@ -49,7 +49,7 @@ An `if` statement may optionally by followed by an `else`, before the `end`, whi
         def end_if:
     end
 
-There is also an `elseif ... then` clause which works very similar to `else if`, except you can discard an `end`:
+There is also an `elseif ... then` clause which works very similar to `else` with another `if` statement inside, except you can discard an `end` with the former:
 
     // Using 'if'/'elseif'/'else'
     a: cmp @number
