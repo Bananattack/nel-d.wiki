@@ -26,6 +26,8 @@ Table of Contents
     - [[Binary Embeds]], by using the `embed` keyword to insert a binary file verbatim.
     - [[Empty Statements]], using a semi-colon `;`.
     - [[If Statements]], using `if ... then` / `elseif` / `else` for conditional compilation on constant expressions, and a convenient shorthand for runtime branching on flags.
+    - [[While Statements]]
+    - [[Repeat Statements]]
 * Miscellaneous
     - [[Integer Literals]] for decimal, hexadecimal or binary integers.
     - [[String Literals]] for textual data.
