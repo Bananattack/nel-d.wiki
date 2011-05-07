@@ -6,6 +6,7 @@ The syntax of a simple if statement takes the form <code>if <em>condition</em> t
 
 If the condition is a [[constant expression|Constant Expressions]], it is used to toggle the compilation of certain subsections of code, and the statements will only be inserted into the final code if the expression is nonzero:
 
+    // Conditional compilation
     let DEBUG = 1
     if DEBUG then
         a: get #10
@@ -13,6 +14,7 @@ If the condition is a [[constant expression|Constant Expressions]], it is used t
 
 Alternatively, the condition can be something that is allowed in a `[[goto ... when|Branches]]` statement -- in fact, those statements are embedded into the translated `if`, and are subject to the same limits on jump distances). Here is an example:
 
+    // Conditional branching at runtime.
     a: get @player.hp
     if zero then
         call player.death
@@ -28,6 +30,7 @@ Alternatively, the condition can be something that is allowed in a `[[goto ... w
 
 An `if` statement may optionally by followed by an `else`, before the `end`, which is the code to execute when a condition is false. This works for both compile-time and run-time variations of the `if` statement. Here is an example with an `else` clause:
 
+    // If and else.
     a: get @player.hp
     if zero then
         call player.death
@@ -47,6 +50,7 @@ An `if` statement may optionally by followed by an `else`, before the `end`, whi
     end
 
 There is also an `elseif ... then` clause which works very similar to `else if`, except you can discard an `end`:
+
     // Using 'if'/'elseif'/'else'
     a: cmp @number
     if = then
