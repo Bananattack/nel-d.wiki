@@ -1,6 +1,6 @@
 [[The Language Reference]] - [[While Statements]]
 
-While statements provide a convenient way to generate to write loops that execute a loop as long their condition is true. They have the form <code>while <em>condition</em> then <em>...statement</em> end</code>, where <b>condition</b> is an argument, similar to one that could be passed to `[[goto ... when |Branches]]`, and <b>statements</b> consist of the code to execute as long as the condition is true.
+While statements provide a convenient way to generate to write loops that execute a loop as long their condition is true. They have the form <code>while <em>condition</em> then <em>...statements</em> end</code>, where <b>condition</b> is an argument, similar to one that could be passed to `[[goto ... when |Branches]]`, and <b>statements</b> consist of the code to execute as long as the condition is true.
 
     x: get #30
     while not zero then
