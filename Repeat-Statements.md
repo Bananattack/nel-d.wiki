@@ -15,8 +15,8 @@ Repeat statements provide a convenient way to generate to write loops that execu
             goto loop when not zero
     end
 
-Infinite Repetiton
-------------------
+Unconditional Repetiton
+-----------------------
 
 If you wish to repeat a loop unconditionally, you can use the form <code>repeat <em>...statements</em> end</code>, where <strong>statements</strong> are the code to repeat unconditionally. You can still break out of the loop by other means, such as a goto statement.
 
