@@ -13,8 +13,8 @@ Repeat statements provide a convenient way to generate to write loops that execu
         def loop:
         begin
             x: dec
-            goto loop when not zero
         end
+        goto loop when not zero
     end
 
 Unconditional Repetiton
