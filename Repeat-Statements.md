@@ -27,8 +27,10 @@ If you wish to repeat a loop unconditionally, you can use the form <code>repeat 
     end
 
     // Equivalent to the above, but with private label:
-    def loop:
+    begin
+        def loop:
         begin
             call player.move
         end
         goto loop
+    end
