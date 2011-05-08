@@ -15,3 +15,9 @@ Next, there is the `/* ... */` comment, which ignores all text between the openi
      As you can observe.
      */
     var foo /*: byte*/ : word
+
+You can also use conditional compilation with [[if statements]] as a means of disabling some code, which will exclude the code if the condition evaluates to zero. But this has the caveat of requiring syntactically valid code inside the brackets, but can be another useful tool.
+
+    if 0 then
+        a: get @unicorn
+    end
