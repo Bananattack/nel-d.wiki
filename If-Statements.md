@@ -21,10 +21,12 @@ Alternatively, the condition can be something that is allowed in a `[[goto ... w
     end
     
     // More-or-less equivalent assembly for an if statement, except that the labels are private in the former.
-    do
+    begin
         a: get @player.hp
         goto end_if when not zero
+        begin
             call player.death
+        end
         def end_if:
     end
 
@@ -39,13 +41,17 @@ An `if` statement may optionally by followed by an `else`, before the `end`, whi
     end
     
     // More-or-less equivalent assembly for an if/else statement, except that the labels are private in the former.
-    do
+    begin
         a: get @player.hp
         goto else_block when not zero
+        begin
             call player.death
             goto end_if
+        end
         def else_block:
+        begin
             call player.hurt
+        end
         def end_if:
     end
 
