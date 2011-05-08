@@ -16,7 +16,7 @@ While statements provide a convenient way to generate to write loops that execut
             x: dec
             goto while_loop
         end
-        def end_while
+        def end_while:
     end
 
 If you prefer, you can use `do` instead of `then` after the `while` condition:
