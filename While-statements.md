@@ -14,8 +14,8 @@ While statements provide a convenient way to generate to write loops that execut
         goto end_while when zero
         begin
             x: dec
-            goto while_loop
         end
+        goto while_loop
         def end_while:
     end
 
