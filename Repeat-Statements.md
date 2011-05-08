@@ -26,7 +26,7 @@ If you wish to repeat a loop unconditionally, you can use the form <code>repeat 
         call player.move
     end
 
-    // Equivalent to the above, but with private label:
+    // Equivalent to the above, but with private label, except that the labels are completely private in the former.
     begin
         def loop:
         begin
