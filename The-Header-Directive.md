@@ -21,6 +21,7 @@ Header Settings
 Example
 -------
 Here is one example of an possible header directive:
+
     ines:
         mapper = 4, // MMC3
         prg = 32, // 32 x 16K PRG ROM chunks
