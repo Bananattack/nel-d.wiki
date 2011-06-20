@@ -17,6 +17,7 @@ The RAM position can also be modified. This is done by a `ram loc:` statement. T
 Example
 -------
 Here is an example with each kind of relocation directive being utilized:
+
     ram 0x00:
         var playerX, playerY : word
     ram 0x200:
