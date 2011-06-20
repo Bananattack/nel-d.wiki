@@ -38,6 +38,7 @@ If you need to jump further than the default `-128 .. 127` bytes, then you shoul
     // ...
     def foo:
 with something like this:
+
     goto skip when not condition
     goto foo
     def skip:
