@@ -1,6 +1,6 @@
 [[The Language Reference]] - [[Scoping]]
 
-Sometimes it is useful to define a private scope for symbol definitions. Often you want to reuse the name of a previously symbol, and it can be convenient to not have to prefix names to prevent name duplicates. Perhaps you are making a few labels which you only really care to use in a subroutine. At any rate, there is a scoping block for just that, using `begin` and `end` to delimit it.
+Sometimes it is useful to define a private scope for symbol definitions. Often you want to reuse the name of a previously declared symbol, and it can be convenient to not have to prefix names to prevent name duplicates. Perhaps you are making a few labels which you only really care to use in a subroutine. At any rate, there is a scoping block for just that, using `begin` and `end` to delimit it.
 
 `begin` / `end` creates a new scope for the symbols, allowing access to those newly-defined symbols only from inside its block.
 
