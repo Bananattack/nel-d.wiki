@@ -6,7 +6,7 @@ Relocation
 ----------
 Relocation can be accomplished by `in bnk, position:` where **bnk** is the name of a program bank to choose (which must be previously defined with one of your [[bank definitions]]), and **position** is the place to start the program counter within that bank. **position** is an unsigned 16-bit expression in the range `0 .. 65535`, is an unsigned 16-bit expression in the range `0 .. 65535`, which must be greater than the current position for this bank (You cannot move backwards in a bank).
 
-A bank has no position by default, so the first position becomes its **origin** point. After that continuous space between `origin .. origin + size` becomes available to the bank. Unused space is padded with `0xFF` bytes.
+A bank has no position by default, so the first position becomes its **origin** point. After that contiguous space between `origin .. origin + size` becomes available to the bank.
 
 To switch to a bank, but not change the location in the bank, just do `in bnk:` and it will use the last position. Note that the bank must have been set a position previously for this to be useful.
 
