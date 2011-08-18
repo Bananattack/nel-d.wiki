@@ -4,14 +4,14 @@ Interrupts are an important kind of software routine which are triggered when sp
 
 Code will contain a snippet like this to setup the interrupt table:
 
-    rom 0xFFFA:
+    in prg, 0xFFFA:
         word: nmi, reset, irq
 
-This *must* be done, or else there is no way to start the ROM or handle necessary interrupts. Some code will point *irq* to 0, because they don't use interrupts, but you need to be extremely careful to ensure that interrupts are off if you do that (or else it could start running code based on RAM values, which is probably not a good idea).
+This *must* be done in a PRG ROM bank, or else there is no way to start the ROM or handle necessary interrupts. Some code will point *irq* to 0, because they don't use interrupts, but you need to be extremely careful to ensure that interrupts are off if you do that (or else it could start running code based on RAM values, which is probably not a good idea).
 
 Here is a stripped down example layout of a program:
 
-    rom bank 0, 0xC000:
+    in prg, 0xC000:
         def reset:
             p: unset decimal, set interrupt
             x: get #0xFF, put s, inc
@@ -32,9 +32,9 @@ Here is a stripped down example layout of a program:
             a: pull, put y, pull, put x, pull
             resume
         
-    rom bank 1, 0xE000:
+    in prg, 0xE000:
         -- ... some ROM data, etc.
-    rom 0xFFFA:
+    in prg, 0xFFFA:
         word: nmi, reset, irq
 
 There are a few important things to notice here. `reset` is the "main program" which do setup and then have an infinite loop where all the processing code goes, and it is interrupted by the `nmi` and `irq` handlers which handle events and then resume to the main program. To prevent corruption of registers in the main program, the `nmi` and `irq` will save all the registers by pushing them on the stack, do something, and then restore all the registers by pulling the values off the stack. `nmi` and `irq` then use a statement called `rti` to resume the main program.
