@@ -12,12 +12,10 @@ The directive's general form is structured like so:
 
 Header Settings
 ---------------
-* `mapper` - Required. The memory mapper number, according to the iNES specification.
-* `prg` - Required. The number of 16K PRG ROM banks in this cart.
-* `chr` - Required. The number of 8K CHR ROM banks in this cart.
-* `mirroring` - Optional. Nametable "mirroring" setting, where 0 is horizontal, and 1 is vertical. Defaults to 0.
-* `battery` - Optional. Whether or not this cartridge has battery-backed RAM. Defaults to 0.
-* `fourscreen` - Optional. Whether or not this cartridge has extra hardware for four nametables. Defaults to 0.
+* `mapper` - The cartridge's mapper number, according to the iNES specification.
+* `mirroring` - Nametable mirroring setting, where 0 is horizontal, and 1 is vertical. Defaults to 0 (horizontal).
+* `battery` - Whether or not this cartridge has battery-backed RAM. Defaults to 0 (no battery).
+* `fourscreen` - Whether or not this cartridge has extra hardware for four nametables. Defaults to 0.
 
 Example
 -------
