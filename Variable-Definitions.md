@@ -10,10 +10,11 @@ Example
 -------
 Here are some variable definitions:
 
-    ram 0x00:
+    bank ram : ram[2048]
+    in ram, 0x000:
         var pointer : word
         var playerX, playerY : word
         var updateSprites : byte
-    ram 0x200:
+    in ram, 0x200:
         var sprite_data : byte[256]
 
