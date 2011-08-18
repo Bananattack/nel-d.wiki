@@ -4,7 +4,7 @@ Relocation directives affect what memory area of ROM to write to or where to res
 
 Relocation
 ----------
-Relocation can be accomplished by `in bnk, position:` where **bnk** is the name of a program bank to choose (which must be previously defined with a [[Bank Definition]]), and **position** is the place to start the program counter within that bank. **position** is an unsigned 16-bit expression in the range `0 .. 65535`, is an unsigned 16-bit expression in the range `0 .. 65535`, which must be greater than the current position for this bank (You cannot move backwards in a bank).
+Relocation can be accomplished by `in bnk, position:` where **bnk** is the name of a program bank to choose (which must be previously defined with one of your [[bank definitions]]), and **position** is the place to start the program counter within that bank. **position** is an unsigned 16-bit expression in the range `0 .. 65535`, is an unsigned 16-bit expression in the range `0 .. 65535`, which must be greater than the current position for this bank (You cannot move backwards in a bank).
 
 A bank has no position by default, so the first position becomes its **origin** point. After that continuous space between `origin .. origin + size` becomes available to the bank. Unused space is padded with `0xFF` bytes.
 
