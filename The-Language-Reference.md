@@ -11,6 +11,7 @@ Table of Contents
     - [[Relocation Directives]], using the `in` keyword to layout different parts of the program.
     - [[Inclusion Directives]], using the `include` keyword to require an external source file.
 * Definitions
+    - [[Bank Definitions]], using the `bank` keyword to declare sections of RAM, PRG ROM and CHR ROM.
     - [[Label Definitions]], using the `def` keyword to point to a particular section.
     - [[Constant Definitions]], using the `let` keyword.
     - [[Enumeration Definitions]], using the `enum` keyword to declare several sequential constants.
