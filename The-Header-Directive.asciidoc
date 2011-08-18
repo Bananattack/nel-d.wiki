@@ -1,6 +1,6 @@
 [[The Language Reference]] - [[The Header Directive]]
 
-The header directive defines an iNES header, which describes what sort of cartridge ROM to generate. This is done by declaring a header with the `ines` keyword. It should appear before any other statements.
+The header directive defines an iNES header, which describes what sort of cartridge ROM to generate. This is done by declaring a header with the `ines` keyword. It should appear before any other statements (constants are excepted; they can be defined beforehand if it helps).
 
 The directive's general form is structured like so:
 
@@ -23,7 +23,5 @@ Here is one example of an possible header directive:
 
     ines:
         mapper = 4, // MMC3
-        prg = 32, // 32 x 16K PRG ROM chunks
-        chr = 32, // 32 x 8K CHR ROM chunks
         mirroring = 0 // Horizontally mirrored.
         battery = 1 // Has save RAM.
