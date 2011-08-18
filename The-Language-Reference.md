@@ -8,7 +8,7 @@ Table of Contents
 -----------------
 * Directives
     - [[The Header Directive]], using the `ines` keyword to setup the output file.
-    - [[Relocation Directives]], using `rom`, `rom bank` and `ram` to move addresses within the code.
+    - [[Relocation Directives]], using the `in` keyword to layout different parts of the program.
     - [[Inclusion Directives]], using the `include` keyword to require an external source file.
 * Definitions
     - [[Label Definitions]], using the `def` keyword to point to a particular section.
