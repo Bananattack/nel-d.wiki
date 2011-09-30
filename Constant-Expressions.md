@@ -2,7 +2,11 @@
 
 Constant expressions are a combination of constant numeric terms. Depending on their use, expressions are sometimes constrained to 8-bit unsigned integers between `0 .. 255`, but they are otherwise forced to be in the 16-bit unsigned range `0 .. 65536`. This limit depends on context, but the compiler will error if an operation will overflow its allowed range in a particular context, so no mistakes go unnoticed.
 
-Constant expressions can consist of terms, and (optionally) operations between those terms. Terms can be [[integers|Integer Literals]], the offsets of [[variables|Variable Definitions]] and [[labels|Label Definitions]], and the values of [[named constants|Constant Definitions]].
+Constant expressions can consist of terms, and (optionally) operations between those terms.
+
+Terms
+-----
+Terms can be [[integers|Integer Literals]], the offsets of [[variables|Variable Definitions]] or [[labels|Label Definitions]], or the values of [[named constants|Constant Definitions]].
 
 Binary Operators
 ----------------
