@@ -1,6 +1,10 @@
 [[The Language Reference]] - [[Integer Literals]]
 
-Integers, as referred to in this manual, describe a specific (unsigned) subset of the integers, consisting of positive numbers and the number zero. Depending on their use, these literals are sometimes constrained to 8-bit unsigned integers between `0 .. 255`, but they are otherwise forced to be in the 16-bit unsigned range `0 .. 65536`. This limitation depends on context (as an example, [[Addressing Modes|Registers & Memory Addressing Modes]]), but it should make sense for the most part. In the case of a constant overflow, the compiler will raise an error.
+Integers, as referred to in this manual, describe a specific (unsigned) subset of the integers, consisting of positive numbers and the number zero.
+
+Depending on their use, these literals are sometimes constrained to **8-bit unsigned** integers between `0 .. 255`, but they are otherwise forced to be in the **16-bit unsigned** range `0 .. 65536`.
+
+This limitation depends on context (as an example, [[Addressing Modes|Registers & Memory Addressing Modes]]), but it should make sense for the most part. In the case of a constant overflow, the compiler will raise an error.
 
 Decimal Integers
 ----------------
