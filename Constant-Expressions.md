@@ -6,7 +6,7 @@ Constant expressions can consist of terms, and (optionally) operations between t
 
 Terms
 -----
-Terms can be [[integers|Integer Literals]], the offsets of [[variables|Variable Definitions]] or [[labels|Label Definitions]], or the values of [[named constants|Constant Definitions]].
+Terms can be literal [[integer values|Integer Literals]], the offsets of [[variables|Variable Definitions]] or [[labels|Label Definitions]], or the values of [[named constants|Constant Definitions]].
 
 Binary Operators
 ----------------
