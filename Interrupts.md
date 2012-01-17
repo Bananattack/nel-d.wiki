@@ -33,7 +33,7 @@ Here is a stripped down example layout of a program:
             resume
         
     in prg, 0xE000:
-        -- ... some ROM data, etc.
+        // ... some ROM data, etc.
     in prg, 0xFFFA:
         word: nmi, reset, irq
 
