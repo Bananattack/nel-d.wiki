@@ -15,20 +15,20 @@ Here is a stripped down example layout of a program:
         def reset:
             p: unset decimal, set interrupt
             x: get #0xFF, put s, inc
-            -- ... clear ram, setup PPU and other things
+            // ... clear ram, setup PPU and other things
             local loop:
-                -- ... main loop code goes here
+                // ... main loop code goes here
                 goto loop
             
         def nmi:
             a: push, get x, push, get y, push
-            -- ... vblank handler code goes here 
+            // ... vblank handler code goes here 
             a: pull, put y, pull, put x, pull
             resume
         
         def irq:
             a: push, get x, push, get y, push
-            -- ... IRQ handler code goes here. 
+            // ... IRQ handler code goes here. 
             a: pull, put y, pull, put x, pull
             resume
         
